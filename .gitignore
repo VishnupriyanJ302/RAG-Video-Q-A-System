@@ -1,0 +1,5 @@
+videos/
+audios/
+jsons/
+*.mp4
+*.joblib
