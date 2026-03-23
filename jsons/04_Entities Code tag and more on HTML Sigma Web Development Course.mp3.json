@@ -1,0 +1,1895 @@
+{
+    "chunks": [
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 0.0,
+            "end": 2.6,
+            "text": " Guys, we have seen almost everything in HTML."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 2.6,
+            "end": 5.3,
+            "text": " In today's video, we will conclude HTML"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 5.3,
+            "end": 7.5,
+            "text": " and talk about some miscellaneous things"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 7.5,
+            "end": 10.1,
+            "text": " which will help you in your web development journey."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 10.1,
+            "end": 12.5,
+            "text": " After that, we will start the CSS with the upcoming videos."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 12.5,
+            "end": 14.700000000000001,
+            "text": " I am concluding HTML. I am very excited."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 14.700000000000001,
+            "end": 18.900000000000002,
+            "text": " You guys like this video and write the sigma-patch-op in the comment section below."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 18.900000000000002,
+            "end": 20.3,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 20.3,
+            "end": 21.7,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 30.7,
+            "end": 33.5,
+            "text": " So guys, as you can see, I have come to my computer screen"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 33.5,
+            "end": 36.1,
+            "text": " and without wasting time, I will create a new folder here"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 36.1,
+            "end": 37.8,
+            "text": " which I will name as video 13."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 37.8,
+            "end": 40.9,
+            "text": " I will click on shift and right to open VS Code in this folder."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 40.9,
+            "end": 45.0,
+            "text": " And I will create a file called index.html."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 45.0,
+            "end": 45.7,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 45.7,
+            "end": 49.0,
+            "text": " Now, I have created an index.html file here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 49.0,
+            "end": 50.8,
+            "text": " Now, I want to tell you guys something."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 50.8,
+            "end": 55.3,
+            "text": " There are many things in HTML that you have to explore by yourself."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 55.3,
+            "end": 59.3,
+            "text": " I will tell you some things and I will conclude HTML after this video."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 59.3,
+            "end": 61.4,
+            "text": " If you want to write in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 61.4,
+            "end": 65.3,
+            "text": " let me toggle the screencast mode by turning on the word wrap."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 65.3,
+            "end": 67.39999999999999,
+            "text": " If you want to write in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 67.39999999999999,
+            "end": 69.1,
+            "text": " 3 is greater than 4."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 69.1,
+            "end": 70.39999999999999,
+            "text": " Okay. If you want to write this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 70.39999999999999,
+            "end": 72.6,
+            "text": " If you try to write this in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 72.6,
+            "end": 74.1,
+            "text": " let me show you its preview."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 74.1,
+            "end": 76.3,
+            "text": " So, it has written 3 is greater than 4 here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 76.3,
+            "end": 76.7,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 76.7,
+            "end": 78.2,
+            "text": " Now, let's say I write here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 78.2,
+            "end": 81.2,
+            "text": " this is the code for paragraph."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 81.2,
+            "end": 82.4,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 82.4,
+            "end": 84.1,
+            "text": " And I write something like this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 84.1,
+            "end": 85.2,
+            "text": " Now, I have written this here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 85.2,
+            "end": 85.8,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 85.8,
+            "end": 88.3,
+            "text": " I want it to appear here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 88.3,
+            "end": 90.89999999999999,
+            "text": " But, you can see that it won't appear here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 90.89999999999999,
+            "end": 91.8,
+            "text": " Why won't it appear here?"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 91.8,
+            "end": 94.6,
+            "text": " Because how will it know that I want to write the paragraph code"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 94.6,
+            "end": 97.8,
+            "text": " or I want to use this P tag as a syntax."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 97.8,
+            "end": 100.8,
+            "text": " So, HTML entities are used to avoid this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 100.8,
+            "end": 103.2,
+            "text": " Now, let me tell you what HTML entities are."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 103.2,
+            "end": 106.1,
+            "text": " If you write here amp%lt semicolon,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 106.1,
+            "end": 107.4,
+            "text": " lt for less than,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 107.4,
+            "end": 110.3,
+            "text": " then you can write it as lt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 110.3,
+            "end": 113.7,
+            "text": " Now, if you write amp%lt semicolon here"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 113.7,
+            "end": 116.6,
+            "text": " and replace it with amp%lt semicolon,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 116.6,
+            "end": 117.89999999999999,
+            "text": " and the greater than is simple,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 117.89999999999999,
+            "end": 120.39999999999999,
+            "text": " you can replace it with amp%gt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 120.39999999999999,
+            "end": 122.5,
+            "text": " Let me show you this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 122.5,
+            "end": 126.0,
+            "text": " If you replace it with amp%gt semicolon,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 126.0,
+            "end": 127.8,
+            "text": " then what will happen is"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 127.8,
+            "end": 131.4,
+            "text": " it will appear here as it is written."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 131.4,
+            "end": 133.79999999999998,
+            "text": " As you can see, let me zoom in and show you."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 133.79999999999998,
+            "end": 134.29999999999998,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 134.29999999999998,
+            "end": 137.9,
+            "text": " So, what happens is that HTML entities are used"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 137.9,
+            "end": 141.9,
+            "text": " to write things that may collide with HTML syntax."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 141.9,
+            "end": 143.4,
+            "text": " What does it mean to collide?"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 144.20000000000002,
+            "end": 146.20000000000002,
+            "text": " If we write the paragraph tag code here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 146.20000000000002,
+            "end": 149.20000000000002,
+            "text": " then how will HTML entities know that it is a paragraph tag code"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 149.20000000000002,
+            "end": 151.70000000000002,
+            "text": " or you actually want to write this as it is."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 151.70000000000002,
+            "end": 153.4,
+            "text": " There is a pre tag for this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 153.4,
+            "end": 156.20000000000002,
+            "text": " If you put anything in the pre tag and you write here"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 156.20000000000002,
+            "end": 159.0,
+            "text": " then p thisisaperra."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 159.0,
+            "end": 161.0,
+            "text": " So, if you write it like this,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 161.0,
+            "end": 162.5,
+            "text": " then it will appear here as it is written."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 162.5,
+            "end": 164.1,
+            "text": " As you can see."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 164.1,
+            "end": 165.70000000000002,
+            "text": " It will appear as it is."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 165.70000000000002,
+            "end": 167.3,
+            "text": " And along with that,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 167.3,
+            "end": 169.0,
+            "text": " if you write new lines here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 169.0,
+            "end": 172.6,
+            "text": " thisisafterfuenewlines."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 172.6,
+            "end": 173.1,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 173.1,
+            "end": 174.7,
+            "text": " And some more."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 174.7,
+            "end": 175.9,
+            "text": " If you write it like this,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 175.9,
+            "end": 177.4,
+            "text": " then it will appear as it is."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 177.4,
+            "end": 179.0,
+            "text": " All spaces are intact."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 179.0,
+            "end": 180.9,
+            "text": " All new lines are intact."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 180.9,
+            "end": 182.79999999999998,
+            "text": " But here it's not like tags will show up."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 182.79999999999998,
+            "end": 185.2,
+            "text": " We'll have to use entities for tags."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 185.2,
+            "end": 187.2,
+            "text": " So, this is pre tag HTML."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 187.2,
+            "end": 188.29999999999998,
+            "text": " So, we've seen entities."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 188.29999999999998,
+            "end": 189.4,
+            "text": " We've seen pre tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 189.4,
+            "end": 191.1,
+            "text": " If you want to put a copyright symbol,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 191.1,
+            "end": 194.29999999999998,
+            "text": " then you can write amp% copy semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 194.29999999999998,
+            "end": 196.79999999999998,
+            "text": " And as you write amp% copy semicolon here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 196.79999999999998,
+            "end": 198.79999999999998,
+            "text": " then you'll see a copyright symbol here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 198.79999999999998,
+            "end": 199.79999999999998,
+            "text": " As you can see."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 199.79999999999998,
+            "end": 200.4,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 200.4,
+            "end": 203.20000000000002,
+            "text": " So, you can do such things with the help of HTML entities."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 203.20000000000002,
+            "end": 205.0,
+            "text": " So, you can try out all these examples."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 205.0,
+            "end": 206.70000000000002,
+            "text": " Non-breaking spaces."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 206.70000000000002,
+            "end": 209.0,
+            "text": " Along with that, you can use special symbols like"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 209.0,
+            "end": 210.20000000000002,
+            "text": " we've seen copyright."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 210.20000000000002,
+            "end": 213.5,
+            "text": " Amp% NBSP space is used."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 213.5,
+            "end": 214.8,
+            "text": " And it's very important."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 214.8,
+            "end": 216.3,
+            "text": " So, if I write here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 216.3,
+            "end": 217.4,
+            "text": " copyright."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 217.4,
+            "end": 217.70000000000002,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 217.70000000000002,
+            "end": 220.4,
+            "text": " I write copyright here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 220.4,
+            "end": 221.8,
+            "text": " And suppose I want for some reason"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 221.8,
+            "end": 223.4,
+            "text": " to see a lot of spaces here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 223.4,
+            "end": 225.1,
+            "text": " And I write code with Harry here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 225.1,
+            "end": 225.6,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 225.6,
+            "end": 227.3,
+            "text": " So, if I write copyright code with Harry,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 227.3,
+            "end": 229.0,
+            "text": " then this space will be considered as a fake space."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 229.0,
+            "end": 232.1,
+            "text": " Because the extra spaces in HTML are ignored."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 232.1,
+            "end": 233.0,
+            "text": " So, if you see here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 233.0,
+            "end": 236.0,
+            "text": " the code with Harry came immediately after the copyright."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " But ideally, we don't want that."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 238.0,
+            "end": 241.6,
+            "text": " What we want is that the spaces that I've put here should come."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 241.6,
+            "end": 242.8,
+            "text": " So, don't put spaces."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 242.8,
+            "end": 244.8,
+            "text": " You put amp% NBSP."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 244.8,
+            "end": 247.6,
+            "text": " The more you put amp% NBSP, the more spaces you'll get."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 247.6,
+            "end": 248.3,
+            "text": " You see here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 248.3,
+            "end": 249.6,
+            "text": " These spaces are coming."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 249.6,
+            "end": 252.3,
+            "text": " So, whenever you want to put literally spaces in your HTML code,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 252.3,
+            "end": 255.4,
+            "text": " amp% NBSP is something you should go after."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 255.4,
+            "end": 256.0,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 256.0,
+            "end": 257.0,
+            "text": " So, here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 257.0,
+            "end": 259.3,
+            "text": " how to put these breaking spaces."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 259.3,
+            "end": 260.2,
+            "text": " And along with that,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 260.2,
+            "end": 261.8,
+            "text": " you can do the reserved characters in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 261.8,
+            "end": 263.1,
+            "text": " like less than, greater than,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 263.1,
+            "end": 265.3,
+            "text": " you can do all of these with HTML entities."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 265.3,
+            "end": 266.1,
+            "text": " After this,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 266.1,
+            "end": 267.3,
+            "text": " what is quotation tag?"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 267.3,
+            "end": 270.5,
+            "text": " Quotation tag helps you to write quotations like this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 270.5,
+            "end": 273.1,
+            "text": " I'll also give you an example of quotation tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 273.1,
+            "end": 275.1,
+            "text": " So, quotation tag works like this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 275.1,
+            "end": 276.2,
+            "text": " And as you write here,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 276.2,
+            "end": 277.4,
+            "text": " this is quotation text here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 277.4,
+            "end": 279.1,
+            "text": " So, what will happen is that search engines will know"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 279.1,
+            "end": 280.7,
+            "text": " that you are actually writing quotations."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 280.7,
+            "end": 281.8,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 281.8,
+            "end": 284.5,
+            "text": " And you can also style it with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 284.5,
+            "end": 289.1,
+            "text": " Then, you can put the URL of anything you want to cite."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 289.1,
+            "end": 290.9,
+            "text": " Similarly, you can also use the Q tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 290.9,
+            "end": 291.7,
+            "text": " Cite is equal to,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 291.7,
+            "end": 292.7,
+            "text": " you can put the URL here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 292.7,
+            "end": 293.0,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 293.0,
+            "end": 296.0,
+            "text": " So, you can cite any research article."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 296.0,
+            "end": 298.7,
+            "text": " Or there can be other reasons like if you want to cite Wikipedia,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 298.7,
+            "end": 300.1,
+            "text": " then you can use this tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 300.1,
+            "end": 300.6,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 300.6,
+            "end": 303.3,
+            "text": " And you can obviously style it with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 303.3,
+            "end": 305.3,
+            "text": " So, these are our quotation tags."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 305.3,
+            "end": 305.7,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 305.7,
+            "end": 307.1,
+            "text": " And HTML entities."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 307.1,
+            "end": 309.7,
+            "text": " Then, some HTML tags are obsolete."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 309.7,
+            "end": 311.2,
+            "text": " Like font tag has become obsolete."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 311.2,
+            "end": 314.1,
+            "text": " Because we handle font with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 314.1,
+            "end": 315.70000000000005,
+            "text": " We don't use font tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 315.70000000000005,
+            "end": 318.90000000000003,
+            "text": " There were many attributes in font like color, size."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 318.90000000000003,
+            "end": 321.90000000000003,
+            "text": " And you can use font tag like this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 321.90000000000003,
+            "end": 324.90000000000003,
+            "text": " But it's not recommended that you use font tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 324.90000000000003,
+            "end": 328.40000000000003,
+            "text": " Then, center tag was helpful in centering things."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 328.40000000000003,
+            "end": 331.70000000000005,
+            "text": " But now, I'll recommend you that we'll center with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 331.70000000000005,
+            "end": 332.6,
+            "text": " Flexbooks, Grid, etc."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 332.6,
+            "end": 334.1,
+            "text": " Which will learn from modern CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 334.1,
+            "end": 335.5,
+            "text": " So, all these tags are those"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 335.5,
+            "end": 337.70000000000005,
+            "text": " about which you should know."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 337.70000000000005,
+            "end": 340.1,
+            "text": " But you should also know that you don't have to use them."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 340.1,
+            "end": 340.70000000000005,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 340.70000000000005,
+            "end": 342.0,
+            "text": " I hope that helps."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 342.1,
+            "end": 342.9,
+            "text": " Then, code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 342.9,
+            "end": 344.6,
+            "text": " The most important tag for coders."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 344.6,
+            "end": 346.6,
+            "text": " Like you're seeing this website,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 346.6,
+            "end": 347.5,
+            "text": " codewithery.com."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 347.5,
+            "end": 350.6,
+            "text": " Here, you're seeing that I've used the code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 350.6,
+            "end": 354.1,
+            "text": " And if you're excited about this,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 354.1,
+            "end": 357.2,
+            "text": " then I'll tell you that I'm using a library called Prism CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 357.2,
+            "end": 358.8,
+            "text": " Many people ask me."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 358.8,
+            "end": 361.3,
+            "text": " And how to do all these things, I'll tell you."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 361.3,
+            "end": 364.4,
+            "text": " Prism.js."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 364.4,
+            "end": 366.6,
+            "text": " This will help you highlight your code."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 366.6,
+            "end": 368.2,
+            "text": " So, you can put your code in your blog."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 368.2,
+            "end": 369.6,
+            "text": " I'm using this library."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 369.6,
+            "end": 370.8,
+            "text": " I'll tell you how to do all this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 370.8,
+            "end": 372.2,
+            "text": " I'm also using React."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 372.2,
+            "end": 374.0,
+            "text": " So, we'll learn all those things later."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 374.0,
+            "end": 375.40000000000003,
+            "text": " So, don't worry."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 375.40000000000003,
+            "end": 377.40000000000003,
+            "text": " But if you want to write code,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 377.40000000000003,
+            "end": 379.0,
+            "text": " then you have to use code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 379.0,
+            "end": 380.40000000000003,
+            "text": " If you go to its source code,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 380.40000000000003,
+            "end": 381.0,
+            "text": " and right click,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 381.0,
+            "end": 385.0,
+            "text": " then you'll see that any code is written in the code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 385.0,
+            "end": 386.8,
+            "text": " I've put pre and then code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 386.8,
+            "end": 387.8,
+            "text": " If you see below."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 387.8,
+            "end": 390.40000000000003,
+            "text": " So, if you find any type of code on my site,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 390.40000000000003,
+            "end": 391.6,
+            "text": " then it will be in the code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 391.6,
+            "end": 392.2,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 392.2,
+            "end": 394.0,
+            "text": " So, here you can copy the code,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " and then paste it and run it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 396.0,
+            "end": 398.6,
+            "text": " So, you can also write multi-line code in pre."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 398.6,
+            "end": 399.5,
+            "text": " Why pre is added?"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 399.5,
+            "end": 401.3,
+            "text": " So that the new lines are intact."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 401.3,
+            "end": 402.1,
+            "text": " For example,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 402.1,
+            "end": 404.1,
+            "text": " suppose I want to write a code here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 404.1,
+            "end": 406.7,
+            "text": " Suppose I want to write a Python code."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 406.7,
+            "end": 407.5,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 407.5,
+            "end": 409.1,
+            "text": " Or suppose I want to write an HTML code."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 409.1,
+            "end": 410.1,
+            "text": " I'll press Ctrl N."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 410.1,
+            "end": 412.1,
+            "text": " And I'll make it HTML."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 412.1,
+            "end": 415.3,
+            "text": " And I'll mark an exclamation mark and enter it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 415.3,
+            "end": 416.9,
+            "text": " And I'll copy and paste it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 416.9,
+            "end": 418.5,
+            "text": " And I'll write in H1,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 418.5,
+            "end": 425.1,
+            "text": " that this is HTML boilerplate code."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 425.1,
+            "end": 425.7,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 425.7,
+            "end": 428.1,
+            "text": " So, if I preview this,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 428.3,
+            "end": 432.3,
+            "text": " then here this is HTML boilerplate code is rendered."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 432.3,
+            "end": 434.5,
+            "text": " If I want to write the code as it is,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 434.5,
+            "end": 438.1,
+            "text": " then I'll have to replace this less than sign."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 438.1,
+            "end": 440.1,
+            "text": " I'll write change all occurrences."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 440.1,
+            "end": 443.5,
+            "text": " And I'll do ampersand lts semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 443.5,
+            "end": 445.1,
+            "text": " I told you, lts semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 445.1,
+            "end": 445.90000000000003,
+            "text": " And along with that,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 445.90000000000003,
+            "end": 448.70000000000005,
+            "text": " I'll write the greater than sign and change all occurrences."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 448.70000000000005,
+            "end": 452.70000000000005,
+            "text": " ampersand gts semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 452.70000000000005,
+            "end": 454.5,
+            "text": " Now, I'll paste this code there."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 454.5,
+            "end": 455.90000000000003,
+            "text": " I can't do as it is paste."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 455.90000000000003,
+            "end": 456.5,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 456.5,
+            "end": 457.90000000000003,
+            "text": " So, this is also very important."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 458.09999999999997,
+            "end": 460.09999999999997,
+            "text": " Now, it'll come here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 460.09999999999997,
+            "end": 462.09999999999997,
+            "text": " So, here the code as it is is rendered."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 462.09999999999997,
+            "end": 464.09999999999997,
+            "text": " So, anyone who wants to copy can do it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 464.09999999999997,
+            "end": 465.09999999999997,
+            "text": " You have to note one thing,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 465.09999999999997,
+            "end": 465.9,
+            "text": " because of the pre tag,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 465.9,
+            "end": 466.7,
+            "text": " these spaces are also coming."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 466.7,
+            "end": 468.09999999999997,
+            "text": " If you want these spaces not to come,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 468.09999999999997,
+            "end": 469.5,
+            "text": " then you select them."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 469.5,
+            "end": 471.09999999999997,
+            "text": " Press Shift and Tab."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 471.09999999999997,
+            "end": 472.29999999999995,
+            "text": " So, what happens with Shift Tab?"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 472.29999999999995,
+            "end": 473.09999999999997,
+            "text": " An indent reduces."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 473.09999999999997,
+            "end": 473.9,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 473.9,
+            "end": 475.09999999999997,
+            "text": " So, you can do this."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 475.09999999999997,
+            "end": 475.9,
+            "text": " And then,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 475.9,
+            "end": 477.9,
+            "text": " press backspace here."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 477.9,
+            "end": 479.29999999999995,
+            "text": " And I'll remove extra space from here too."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 479.29999999999995,
+            "end": 481.29999999999995,
+            "text": " And now, your code is rendered as you want."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 481.29999999999995,
+            "end": 482.09999999999997,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 482.09999999999997,
+            "end": 484.29999999999995,
+            "text": " And you can style it with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 484.29999999999995,
+            "end": 486.09999999999997,
+            "text": " Prism will use CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 486.1,
+            "end": 488.90000000000003,
+            "text": " I'll tell you how to use these libraries."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 488.90000000000003,
+            "end": 490.70000000000005,
+            "text": " There'll be a lot of things in the upcoming videos."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 490.70000000000005,
+            "end": 493.90000000000003,
+            "text": " But, I just wanted to tell you about some HTML tags"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 493.90000000000003,
+            "end": 495.3,
+            "text": " that you should know about."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 495.3,
+            "end": 495.70000000000005,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 495.70000000000005,
+            "end": 497.1,
+            "text": " Then, character sets."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 497.1,
+            "end": 500.3,
+            "text": " Character sets means which characters you're using in your page."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 500.3,
+            "end": 501.3,
+            "text": " Then, canvas."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 501.3,
+            "end": 502.5,
+            "text": " What is canvas?"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 502.5,
+            "end": 505.90000000000003,
+            "text": " Basically, the use of canvas is done through JavaScript."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 505.90000000000003,
+            "end": 506.5,
+            "text": " But,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 506.5,
+            "end": 508.3,
+            "text": " you can understand canvas as"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 508.3,
+            "end": 510.1,
+            "text": " an element in HTML"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 510.1,
+            "end": 512.3000000000001,
+            "text": " which we use to make graphical shapes."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 512.3000000000001,
+            "end": 512.9,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 512.9,
+            "end": 516.3,
+            "text": " I hope that you've got the complete information about HTML in this video."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 516.3,
+            "end": 517.6999999999999,
+            "text": " You must have got to know it by now."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 517.6999999999999,
+            "end": 520.5,
+            "text": " We'll do CSS with the upcoming videos."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 520.5,
+            "end": 522.3,
+            "text": " HTML is complete."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 522.3,
+            "end": 523.6999999999999,
+            "text": " I hope that you're enjoying it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 523.6999999999999,
+            "end": 525.6999999999999,
+            "text": " All the source code is uploaded on GitHub."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 525.6999999999999,
+            "end": 527.3,
+            "text": " So, do access it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 527.3,
+            "end": 528.6999999999999,
+            "text": " Along with that,"
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 528.6999999999999,
+            "end": 529.9,
+            "text": " this playlist is not accessible."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 529.9,
+            "end": 531.6999999999999,
+            "text": " So, click here and bookmark it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 531.6999999999999,
+            "end": 533.1,
+            "text": " Or click here and save it."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 533.1,
+            "end": 534.6999999999999,
+            "text": " That's all for now, guys."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 534.6999999999999,
+            "end": 536.6999999999999,
+            "text": " Thank you so much, guys, for watching this video."
+        },
+        {
+            "number": "13",
+            "title": "Entities Code tag and more on HTML Sigma Web Development Course",
+            "start": 536.6999999999999,
+            "end": 539.1,
+            "text": " And I'll see you next time."
+        }
+    ],
+    "text": " Guys, we have seen almost everything in HTML. In today's video, we will conclude HTML and talk about some miscellaneous things which will help you in your web development journey. After that, we will start the CSS with the upcoming videos. I am concluding HTML. I am very excited. You guys like this video and write the sigma-patch-op in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, as you can see, I have come to my computer screen and without wasting time, I will create a new folder here which I will name as video 13. I will click on shift and right to open VS Code in this folder. And I will create a file called index.html. Okay. Now, I have created an index.html file here. Now, I want to tell you guys something. There are many things in HTML that you have to explore by yourself. I will tell you some things and I will conclude HTML after this video. If you want to write in HTML, let me toggle the screencast mode by turning on the word wrap. If you want to write in HTML, 3 is greater than 4. Okay. If you want to write this. If you try to write this in HTML, let me show you its preview. So, it has written 3 is greater than 4 here. Okay. Now, let's say I write here, this is the code for paragraph. Okay. And I write something like this. Now, I have written this here. Okay. I want it to appear here. But, you can see that it won't appear here. Why won't it appear here? Because how will it know that I want to write the paragraph code or I want to use this P tag as a syntax. So, HTML entities are used to avoid this. Now, let me tell you what HTML entities are. If you write here amp%lt semicolon, lt for less than, then you can write it as lt semicolon. Now, if you write amp%lt semicolon here and replace it with amp%lt semicolon, and the greater than is simple, you can replace it with amp%gt semicolon. Let me show you this. If you replace it with amp%gt semicolon, then what will happen is it will appear here as it is written. As you can see, let me zoom in and show you. Okay. So, what happens is that HTML entities are used to write things that may collide with HTML syntax. What does it mean to collide? If we write the paragraph tag code here, then how will HTML entities know that it is a paragraph tag code or you actually want to write this as it is. There is a pre tag for this. If you put anything in the pre tag and you write here then p thisisaperra. So, if you write it like this, then it will appear here as it is written. As you can see. It will appear as it is. And along with that, if you write new lines here, thisisafterfuenewlines. Okay. And some more. If you write it like this, then it will appear as it is. All spaces are intact. All new lines are intact. But here it's not like tags will show up. We'll have to use entities for tags. So, this is pre tag HTML. So, we've seen entities. We've seen pre tag. If you want to put a copyright symbol, then you can write amp% copy semicolon. And as you write amp% copy semicolon here, then you'll see a copyright symbol here. As you can see. Okay. So, you can do such things with the help of HTML entities. So, you can try out all these examples. Non-breaking spaces. Along with that, you can use special symbols like we've seen copyright. Amp% NBSP space is used. And it's very important. So, if I write here, copyright. Okay. I write copyright here. And suppose I want for some reason to see a lot of spaces here. And I write code with Harry here. Okay. So, if I write copyright code with Harry, then this space will be considered as a fake space. Because the extra spaces in HTML are ignored. So, if you see here, the code with Harry came immediately after the copyright. But ideally, we don't want that. What we want is that the spaces that I've put here should come. So, don't put spaces. You put amp% NBSP. The more you put amp% NBSP, the more spaces you'll get. You see here. These spaces are coming. So, whenever you want to put literally spaces in your HTML code, amp% NBSP is something you should go after. Okay. So, here, how to put these breaking spaces. And along with that, you can do the reserved characters in HTML, like less than, greater than, you can do all of these with HTML entities. After this, what is quotation tag? Quotation tag helps you to write quotations like this. I'll also give you an example of quotation tag. So, quotation tag works like this. And as you write here, this is quotation text here. So, what will happen is that search engines will know that you are actually writing quotations. Okay. And you can also style it with CSS. Then, you can put the URL of anything you want to cite. Similarly, you can also use the Q tag. Cite is equal to, you can put the URL here. Okay. So, you can cite any research article. Or there can be other reasons like if you want to cite Wikipedia, then you can use this tag. Okay. And you can obviously style it with CSS. So, these are our quotation tags. Okay. And HTML entities. Then, some HTML tags are obsolete. Like font tag has become obsolete. Because we handle font with CSS. We don't use font tag. There were many attributes in font like color, size. And you can use font tag like this. But it's not recommended that you use font tag. Then, center tag was helpful in centering things. But now, I'll recommend you that we'll center with CSS. Flexbooks, Grid, etc. Which will learn from modern CSS. So, all these tags are those about which you should know. But you should also know that you don't have to use them. Okay. I hope that helps. Then, code tag. The most important tag for coders. Like you're seeing this website, codewithery.com. Here, you're seeing that I've used the code tag. And if you're excited about this, then I'll tell you that I'm using a library called Prism CSS. Many people ask me. And how to do all these things, I'll tell you. Prism.js. This will help you highlight your code. So, you can put your code in your blog. I'm using this library. I'll tell you how to do all this. I'm also using React. So, we'll learn all those things later. So, don't worry. But if you want to write code, then you have to use code tag. If you go to its source code, and right click, then you'll see that any code is written in the code tag. I've put pre and then code tag. If you see below. So, if you find any type of code on my site, then it will be in the code tag. Okay. So, here you can copy the code, and then paste it and run it. So, you can also write multi-line code in pre. Why pre is added? So that the new lines are intact. For example, suppose I want to write a code here. Suppose I want to write a Python code. Okay. Or suppose I want to write an HTML code. I'll press Ctrl N. And I'll make it HTML. And I'll mark an exclamation mark and enter it. And I'll copy and paste it. And I'll write in H1, that this is HTML boilerplate code. Okay. So, if I preview this, then here this is HTML boilerplate code is rendered. If I want to write the code as it is, then I'll have to replace this less than sign. I'll write change all occurrences. And I'll do ampersand lts semicolon. I told you, lts semicolon. And along with that, I'll write the greater than sign and change all occurrences. ampersand gts semicolon. Now, I'll paste this code there. I can't do as it is paste. Okay. So, this is also very important. Now, it'll come here. So, here the code as it is is rendered. So, anyone who wants to copy can do it. You have to note one thing, because of the pre tag, these spaces are also coming. If you want these spaces not to come, then you select them. Press Shift and Tab. So, what happens with Shift Tab? An indent reduces. Okay. So, you can do this. And then, press backspace here. And I'll remove extra space from here too. And now, your code is rendered as you want. Okay. And you can style it with CSS. Prism will use CSS. I'll tell you how to use these libraries. There'll be a lot of things in the upcoming videos. But, I just wanted to tell you about some HTML tags that you should know about. Okay. Then, character sets. Character sets means which characters you're using in your page. Then, canvas. What is canvas? Basically, the use of canvas is done through JavaScript. But, you can understand canvas as an element in HTML which we use to make graphical shapes. Okay. I hope that you've got the complete information about HTML in this video. You must have got to know it by now. We'll do CSS with the upcoming videos. HTML is complete. I hope that you're enjoying it. All the source code is uploaded on GitHub. So, do access it. Along with that, this playlist is not accessible. So, click here and bookmark it. Or click here and save it. That's all for now, guys. Thank you so much, guys, for watching this video. And I'll see you next time."
+}

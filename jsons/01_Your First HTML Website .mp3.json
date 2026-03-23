@@ -1,0 +1,5682 @@
+{
+  "chunks": [
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 0.0,
+      "end": 2.7,
+      "text": "In the last video, you guys gave me a lot of love."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 2.7,
+      "end": 5.1000000000000005,
+      "text": "It's my pleasure to keep this course free."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 5.1000000000000005,
+      "end": 6.7,
+      "text": "A like is needed for this free course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 6.7,
+      "end": 8.5,
+      "text": "You know, when I started web development,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 8.5,
+      "end": 10.8,
+      "text": "there was no comprehensive course of this quality."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 10.8,
+      "end": 13.5,
+      "text": "Forget free or paid, there was no such course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 13.5,
+      "end": 15.6,
+      "text": "So I can understand that being free of this course"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 15.6,
+      "end": 17.7,
+      "text": "means so much for some people."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 17.7,
+      "end": 20.1,
+      "text": "And trust me, I'll live up to the expectations."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 20.1,
+      "end": 21.7,
+      "text": "With that said, like this video"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 21.7,
+      "end": 24.5,
+      "text": "because we are going to make our first website in this video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 24.5,
+      "end": 29.0,
+      "text": "In this video, I'm going to order iPhone 15 Pro Max."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 29.0,
+      "end": 31.9,
+      "text": "Let's see what happens in the next video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 31.9,
+      "end": 35.3,
+      "text": "For many of you, this will be your first website in your life."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 35.3,
+      "end": 36.6,
+      "text": "So it's going to be a lot of fun."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 36.6,
+      "end": 37.9,
+      "text": "You guys are excited, right?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 37.9,
+      "end": 38.7,
+      "text": "Write in the comments."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 38.7,
+      "end": 39.4,
+      "text": "I am excited."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 39.4,
+      "end": 42.9,
+      "text": "And I will hurt all the comments in the comments."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 42.9,
+      "end": 43.5,
+      "text": "I will love them."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 43.5,
+      "end": 47.900000000000006,
+      "text": "In this video, we will learn to link an HTML website with CSS and JavaScript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 47.900000000000006,
+      "end": 50.1,
+      "text": "Along with that, in this video, I'm going to give you guys"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 50.1,
+      "end": 53.2,
+      "text": "notes, cheat sheets, and a lot of resources."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 53.2,
+      "end": 55.1,
+      "text": "I will tell you guys some such techniques"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 55.1,
+      "end": 56.8,
+      "text": "which I have learned in years."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 56.800000000000004,
+      "end": 60.900000000000006,
+      "text": "And we will literally speed up your web development speed."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 60.900000000000006,
+      "end": 64.5,
+      "text": "In this video, we will also see how to make our VS Code awesome."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 64.5,
+      "end": 67.5,
+      "text": "Your VS Code screen will look like a killer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 67.5,
+      "end": 69.5,
+      "text": "In this video, I will also tell you guys"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 69.5,
+      "end": 72.0,
+      "text": "how to earn money from web development."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 72.0,
+      "end": 73.9,
+      "text": "So let's start with full energy."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 73.9,
+      "end": 75.2,
+      "text": "Let's roll the intro."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 75.2,
+      "end": 84.8,
+      "text": "Music"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 84.8,
+      "end": 87.10000000000001,
+      "text": "Alright guys, so we have come to our computer screen."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 87.10000000000001,
+      "end": 88.3,
+      "text": "Before we move on to the video,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 88.3,
+      "end": 90.8,
+      "text": "I would like to tell you that you should access this playlist."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 90.8,
+      "end": 93.60000000000001,
+      "text": "Secondly, we are very close to 5 million subscribers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 93.60000000000001,
+      "end": 96.60000000000001,
+      "text": "So if you haven't subscribed yet, then do it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 96.60000000000001,
+      "end": 99.30000000000001,
+      "text": "In today's video, we are going to make our first website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 99.30000000000001,
+      "end": 101.9,
+      "text": "As I already told you, we are going to make it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 101.9,
+      "end": 106.0,
+      "text": "So the first thing we are going to do is to customize our VS Code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 106.0,
+      "end": 110.9,
+      "text": "So this is the folder in which we started our web development series."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 110.9,
+      "end": 114.2,
+      "text": "Now I want to give you guys the source code of this web development series."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 114.2,
+      "end": 116.0,
+      "text": "So I am going to configure the Git."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 116.0,
+      "end": 118.9,
+      "text": "Now it is not necessary to know about the Git for you guys."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 118.9,
+      "end": 122.4,
+      "text": "But I am going to fire the GitHub desktop here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 122.4,
+      "end": 127.10000000000001,
+      "text": "And here I am going to add a new repository."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 127.10000000000001,
+      "end": 131.0,
+      "text": "I am going to click on add, create new repository."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 131.0,
+      "end": 134.5,
+      "text": "I am going to name it Sigma Web Dev Course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 134.5,
+      "end": 136.5,
+      "text": "And this is our folder."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 136.5,
+      "end": 138.2,
+      "text": "So I am going to select this folder."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 138.2,
+      "end": 140.6,
+      "text": "Initialize this repository with readme."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 140.6,
+      "end": 143.2,
+      "text": "And here I am going to write source code for Sigma Web Development Course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 143.2,
+      "end": 144.7,
+      "text": "I am going to click on create repository."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 144.7,
+      "end": 148.9,
+      "text": "By doing this, you will become a repository called Sigma Web Dev Course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 148.9,
+      "end": 153.3,
+      "text": "I am going to add all the relevant things from the first video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 153.3,
+      "end": 155.8,
+      "text": "So these were the two files, relevant from the first video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 155.8,
+      "end": 157.6,
+      "text": "So I am going to name it Video1."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 157.6,
+      "end": 159.1,
+      "text": "Right Click New Folder."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 159.1,
+      "end": 160.9,
+      "text": "I am going to make it Video1 here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 160.9,
+      "end": 163.6,
+      "text": "And I am going to move these two files in Video1 folder."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 163.6,
+      "end": 165.6,
+      "text": "I am not pushing this video on all the Git."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 165.6,
+      "end": 166.6,
+      "text": "This is a sample video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 166.6,
+      "end": 168.1,
+      "text": "You can use your sample videos."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 168.1,
+      "end": 171.3,
+      "text": "So now whatever the source code will be, I will keep updating here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 171.3,
+      "end": 173.3,
+      "text": "And I will keep pushing the Git here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 173.3,
+      "end": 175.3,
+      "text": "How do you push the Git here?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 175.3,
+      "end": 177.20000000000002,
+      "text": "You don't need to learn this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 177.20000000000002,
+      "end": 178.5,
+      "text": "But this procedure is very simple."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 178.5,
+      "end": 179.5,
+      "text": "Why do you use the Git?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 179.5,
+      "end": 183.6,
+      "text": "I would like to tell you that the Git is used by web developers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 183.6,
+      "end": 185.6,
+      "text": "Then general coders are used."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 185.6,
+      "end": 189.9,
+      "text": "When they have to collaborate with their code with other people."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 189.9,
+      "end": 192.4,
+      "text": "So what will happen is that you will work with many programmers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 192.4,
+      "end": 196.4,
+      "text": "And those programmers will collaborate with your source code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 196.4,
+      "end": 200.1,
+      "text": "And to do this kind of collaboration, they will also push some code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 200.1,
+      "end": 201.6,
+      "text": "You will also push some code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 201.6,
+      "end": 203.6,
+      "text": "Maybe a person is editing a file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 203.6,
+      "end": 205.1,
+      "text": "A person is editing a second file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 205.1,
+      "end": 207.1,
+      "text": "So here GitHub is used."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 207.1,
+      "end": 208.6,
+      "text": "And what is GitHub Desktop?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 208.6,
+      "end": 212.6,
+      "text": "GitHub Desktop is a utility to use Git."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 212.6,
+      "end": 215.6,
+      "text": "In Git and GitHub, the difference is that Git is an open source."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 215.6,
+      "end": 217.9,
+      "text": "But GitHub is a Microsoft-owned company."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 217.9,
+      "end": 222.9,
+      "text": "Which uses Git and helps you to host repositories on your web interface."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 222.9,
+      "end": 225.9,
+      "text": "In the upcoming videos, I will tell you more about Git."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 225.9,
+      "end": 229.9,
+      "text": "But I am pushing this repository on my code with GitHub account."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 229.9,
+      "end": 232.9,
+      "text": "The link in the description will get the repository."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 232.9,
+      "end": 236.9,
+      "text": "So as soon as I give you the links, you will get the whole code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 236.9,
+      "end": 238.9,
+      "text": "And I will talk about this later."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 238.9,
+      "end": 240.9,
+      "text": "I am making this video as a course impact."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 240.9,
+      "end": 243.9,
+      "text": "So that absolute beginners can follow it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 243.9,
+      "end": 245.9,
+      "text": "So I will click on the published repository."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 245.9,
+      "end": 249.9,
+      "text": "This code will sync with my GitHub account."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 249.9,
+      "end": 253.9,
+      "text": "So the code that I am going to upload here will go on my GitHub account."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 253.9,
+      "end": 254.9,
+      "text": "And it will sync."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 254.9,
+      "end": 256.9,
+      "text": "The changes that will be here will be there."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 256.9,
+      "end": 258.9,
+      "text": "If no one changes there, I can pull it here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 258.9,
+      "end": 261.9,
+      "text": "By clicking here, I can pull it here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 261.9,
+      "end": 263.9,
+      "text": "I will teach you all this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 263.9,
+      "end": 264.9,
+      "text": "I will dedicate a whole video to Git."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 264.9,
+      "end": 265.9,
+      "text": "Don't worry at all."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 265.9,
+      "end": 267.9,
+      "text": "I did this so that I can give you the code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 267.9,
+      "end": 269.9,
+      "text": "Now I will make a folder called Video2."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 269.9,
+      "end": 271.9,
+      "text": "And I will go into this Video2 folder."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 271.9,
+      "end": 274.9,
+      "text": "I will click Shift and open with VS Code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 274.90000000000003,
+      "end": 276.90000000000003,
+      "text": "So here it is open with code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 276.90000000000003,
+      "end": 277.90000000000003,
+      "text": "You will get this option."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 277.90000000000003,
+      "end": 280.90000000000003,
+      "text": "If you have installed VS Code as I have said."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 280.90000000000003,
+      "end": 283.90000000000003,
+      "text": "If you have done some changes and you haven't checked the checkbox,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 283.90000000000003,
+      "end": 285.90000000000003,
+      "text": "which I have shown you, then you may have a problem."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 285.90000000000003,
+      "end": 288.90000000000003,
+      "text": "So we will dismiss this notification."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 288.90000000000003,
+      "end": 290.90000000000003,
+      "text": "Now whatever file I will make here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 290.90000000000003,
+      "end": 293.90000000000003,
+      "text": "For example, I will make index.html here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 293.90000000000003,
+      "end": 295.90000000000003,
+      "text": "And that file will also be made here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 295.90000000000003,
+      "end": 296.90000000000003,
+      "text": "So everyone knows about this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 296.90000000000003,
+      "end": 298.90000000000003,
+      "text": "I know a lot of intermediate people here who are saying that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 298.90000000000003,
+      "end": 300.90000000000003,
+      "text": "we already know everything."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 300.90000000000003,
+      "end": 302.90000000000003,
+      "text": "But I am making this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 302.90000000000003,
+      "end": 304.90000000000003,
+      "text": "So that everyone can follow along."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 304.90000000000003,
+      "end": 306.90000000000003,
+      "text": "So I will make three files here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 306.90000000000003,
+      "end": 308.90000000000003,
+      "text": "One I made here index.html."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 308.90000000000003,
+      "end": 310.90000000000003,
+      "text": "The second file that I am going to make is style.css."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 310.90000000000003,
+      "end": 313.90000000000003,
+      "text": "And the third file that I am going to make is script.js."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 313.90000000000003,
+      "end": 316.90000000000003,
+      "text": "And the name of these files can be anything."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 316.90000000000003,
+      "end": 319.90000000000003,
+      "text": "But I just want to keep these files self-explanatory."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 319.90000000000003,
+      "end": 321.90000000000003,
+      "text": "So that they get to know what they are doing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 321.90000000000003,
+      "end": 323.90000000000003,
+      "text": "Index.html file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 323.90000000000003,
+      "end": 324.90000000000003,
+      "text": "Script.js."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 324.90000000000003,
+      "end": 325.90000000000003,
+      "text": "Java script file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 325.90000000000003,
+      "end": 327.90000000000003,
+      "text": "Style.css is a style sheet."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 327.90000000000003,
+      "end": 329.90000000000003,
+      "text": "So I made these three files here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 329.90000000000003,
+      "end": 331.90000000000003,
+      "text": "I will go to index.html and put the exclamation mark."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 331.90000000000003,
+      "end": 333.90000000000003,
+      "text": "And as soon as I put the exclamation mark,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 333.90000000000003,
+      "end": 335.90000000000003,
+      "text": "you see this code has come here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 335.90000000000003,
+      "end": 337.90000000000003,
+      "text": "I will click on view word wrap so that you can see the code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 337.90000000000003,
+      "end": 339.90000000000003,
+      "text": "Horizontal scroll bar from word wrap."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 339.90000000000003,
+      "end": 341.90000000000003,
+      "text": "It moves away."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 341.90000000000003,
+      "end": 343.90000000000003,
+      "text": "I checked the word wrap."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 343.90000000000003,
+      "end": 345.90000000000003,
+      "text": "So here you see that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 345.90000000000003,
+      "end": 347.90000000000003,
+      "text": "we will understand this code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 347.90000000000003,
+      "end": 349.90000000000003,
+      "text": "But for now you can understand that this code"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 349.90000000000003,
+      "end": 351.90000000000003,
+      "text": "is the code of HTML."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 351.90000000000003,
+      "end": 353.90000000000003,
+      "text": "Let's use this to make a website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 353.90000000000003,
+      "end": 355.90000000000003,
+      "text": "Now let's come to the extension tab of VS Code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 355.90000000000003,
+      "end": 357.90000000000003,
+      "text": "In the extension tab of VS Code,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 357.90000000000003,
+      "end": 359.90000000000003,
+      "text": "we will enhance the functionality of the extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 359.90000000000003,
+      "end": 361.90000000000003,
+      "text": "To enhance the functionality of the code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 361.90000000000003,
+      "end": 363.90000000000003,
+      "text": "It is used."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 363.90000000000003,
+      "end": 365.90000000000003,
+      "text": "We use the extension of the extension"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 365.90000000000003,
+      "end": 367.90000000000003,
+      "text": "to make VS Code better."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 367.90000000000003,
+      "end": 369.90000000000003,
+      "text": "The extension of VS Code"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 369.90000000000003,
+      "end": 371.90000000000003,
+      "text": "helps us to write code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 371.90000000000003,
+      "end": 373.90000000000003,
+      "text": "So which extension will we use?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 373.90000000000003,
+      "end": 375.90000000000003,
+      "text": "First of all, I will put"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 375.90000000000003,
+      "end": 377.90000000000003,
+      "text": "some extensions that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 377.90000000000003,
+      "end": 379.90000000000003,
+      "text": "will make our VS Code killer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 379.90000000000003,
+      "end": 381.90000000000003,
+      "text": "If your friends have seen it,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 381.90000000000003,
+      "end": 383.90000000000003,
+      "text": "they will say it is correct."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 383.90000000000003,
+      "end": 385.90000000000003,
+      "text": "So I will do it quickly."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 385.90000000000003,
+      "end": 387.90000000000003,
+      "text": "VS Code Icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 387.90000000000003,
+      "end": 389.90000000000003,
+      "text": "It is an extension of VS Code Icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 389.90000000000003,
+      "end": 391.90000000000003,
+      "text": "I will install it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 391.90000000000003,
+      "end": 393.90000000000003,
+      "text": "You will know"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 393.90000000000003,
+      "end": 395.90000000000003,
+      "text": "that whatever file you are looking at,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 395.90000000000003,
+      "end": 397.90000000000003,
+      "text": "it has an icon."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 397.90000000000003,
+      "end": 399.90000000000003,
+      "text": "You can see it in the video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 399.90000000000003,
+      "end": 401.90000000000003,
+      "text": "You can see all the icons here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 401.90000000000003,
+      "end": 403.90000000000003,
+      "text": "Thanks for installing VS Code Icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 403.90000000000003,
+      "end": 405.90000000000003,
+      "text": "I will activate it here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 405.90000000000003,
+      "end": 407.90000000000003,
+      "text": "You can see"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 407.90000000000003,
+      "end": 409.90000000000003,
+      "text": "that these are our icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 409.90000000000003,
+      "end": 411.90000000000003,
+      "text": "If we make a folder in the coming time."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 411.90000000000003,
+      "end": 413.90000000000003,
+      "text": "If we make a folder, it will look like this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 413.90000000000003,
+      "end": 415.90000000000003,
+      "text": "These icons look good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 415.90000000000003,
+      "end": 417.90000000000003,
+      "text": "We will come to the Inches tab."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 417.90000000000003,
+      "end": 419.90000000000003,
+      "text": "There are a lot of good themes that you can use."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 419.90000000000003,
+      "end": 421.90000000000003,
+      "text": "There are some themes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 421.90000000000003,
+      "end": 423.90000000000003,
+      "text": "Jellyfish theme."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 423.90000000000003,
+      "end": 425.90000000000003,
+      "text": "There are a lot of themes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 425.90000000000003,
+      "end": 427.90000000000003,
+      "text": "You can use these themes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 427.90000000000003,
+      "end": 429.90000000000003,
+      "text": "But I can only use one theme at a time."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 429.90000000000003,
+      "end": 431.90000000000003,
+      "text": "This is the theme of default VS Code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 431.90000000000003,
+      "end": 433.90000000000003,
+      "text": "Which shows you"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 433.90000000000003,
+      "end": 435.90000000000003,
+      "text": "VS Code in this way."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 435.90000000000003,
+      "end": 437.90000000000003,
+      "text": "If I change my theme,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 437.90000000000003,
+      "end": 439.90000000000003,
+      "text": "then my VS Code will be seen in a different way."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 439.90000000000003,
+      "end": 441.90000000000003,
+      "text": "I will show you which one I will prefer"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 441.90000000000003,
+      "end": 443.90000000000003,
+      "text": "when it comes to theme."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 443.90000000000003,
+      "end": 445.90000000000003,
+      "text": "Let me show you the theme of GitHub."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 445.90000000000003,
+      "end": 447.90000000000003,
+      "text": "How it looks like."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 447.90000000000003,
+      "end": 449.90000000000003,
+      "text": "It is an official theme"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 449.90000000000003,
+      "end": 451.90000000000003,
+      "text": "given by GitHub."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 451.90000000000003,
+      "end": 453.90000000000003,
+      "text": "It is dark."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 453.90000000000003,
+      "end": 455.90000000000003,
+      "text": "It is light."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 455.90000000000003,
+      "end": 457.90000000000003,
+      "text": "It is dimmed."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 457.90000000000003,
+      "end": 459.90000000000003,
+      "text": "I think this one looks better."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 459.90000000000003,
+      "end": 461.90000000000003,
+      "text": "Because the colors in it"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 461.90000000000003,
+      "end": 463.90000000000003,
+      "text": "are not like this one."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 463.90000000000003,
+      "end": 465.90000000000003,
+      "text": "I will choose this one."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 465.90000000000003,
+      "end": 467.90000000000003,
+      "text": "Because the colors here are different."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 467.90000000000003,
+      "end": 469.90000000000003,
+      "text": "Another theme to be liked"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 469.90000000000003,
+      "end": 471.90000000000003,
+      "text": "is Jellyfish."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 471.90000000000003,
+      "end": 473.90000000000003,
+      "text": "It looks good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 473.90000000000003,
+      "end": 475.90000000000003,
+      "text": "If I install it,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 475.90000000000003,
+      "end": 477.90000000000003,
+      "text": "you can see something like this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 477.90000000000003,
+      "end": 479.90000000000003,
+      "text": "Jellyfish."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 479.90000000000003,
+      "end": 481.90000000000003,
+      "text": "The material theme is also very popular."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 481.90000000000003,
+      "end": 483.90000000000003,
+      "text": "If I use the material theme"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 483.90000000000003,
+      "end": 485.90000000000003,
+      "text": "material theme"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 485.90000000000003,
+      "end": 487.90000000000003,
+      "text": "and material theme icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 487.90000000000003,
+      "end": 489.90000000000003,
+      "text": "If you have installed material theme icons,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 489.90000000000003,
+      "end": 491.90000000000003,
+      "text": "then you can change your icons"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 491.90000000000003,
+      "end": 493.90000000000003,
+      "text": "to control the extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 493.90000000000003,
+      "end": 495.90000000000003,
+      "text": "And here we have installed"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 495.90000000000003,
+      "end": 497.90000000000003,
+      "text": "many extensions."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 497.90000000000003,
+      "end": 499.90000000000003,
+      "text": "I will also tell you how to delete"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 499.90000000000003,
+      "end": 501.90000000000003,
+      "text": "the material theme icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 501.90000000000003,
+      "end": 503.90000000000003,
+      "text": "And if you want,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 503.90000000000003,
+      "end": 505.90000000000003,
+      "text": "then you can use vscode icons."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 505.90000000000003,
+      "end": 507.90000000000003,
+      "text": "If I want the material themes"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 507.90000000000003,
+      "end": 509.90000000000003,
+      "text": "to be deleted,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 509.90000000000003,
+      "end": 511.90000000000003,
+      "text": "then I will delete it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 511.90000000000003,
+      "end": 513.9000000000001,
+      "text": "And you can see"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 513.9000000000001,
+      "end": 515.9000000000001,
+      "text": "all my extensions here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 515.9000000000001,
+      "end": 517.9000000000001,
+      "text": "And I want"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 517.9000000000001,
+      "end": 519.9000000000001,
+      "text": "to use this one."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 519.9000000000001,
+      "end": 521.9000000000001,
+      "text": "And if I want,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 521.9000000000001,
+      "end": 523.9000000000001,
+      "text": "then I can uninstall it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 523.9000000000001,
+      "end": 525.9000000000001,
+      "text": "And if I do uninstall,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 525.9000000000001,
+      "end": 527.9000000000001,
+      "text": "then I have to click on reload."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 527.9,
+      "end": 529.9,
+      "text": "Then my vscode will be reloaded."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 529.9,
+      "end": 531.9,
+      "text": "You can customize your vscode."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 531.9,
+      "end": 533.9,
+      "text": "I will select"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 533.9,
+      "end": 535.9,
+      "text": "my vscode icons here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 535.9,
+      "end": 537.9,
+      "text": "So that my icons look like this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 537.9,
+      "end": 539.9,
+      "text": "I like this a little."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 539.9,
+      "end": 541.9,
+      "text": "I like Jellyfish theme a lot."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 541.9,
+      "end": 543.9,
+      "text": "And there is another extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 543.9,
+      "end": 545.9,
+      "text": "I will not install it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 545.9,
+      "end": 547.9,
+      "text": "But I just want to tell you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 547.9,
+      "end": 549.9,
+      "text": "Another extension is ES7."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 549.9,
+      "end": 551.9,
+      "text": "When we react, you will know."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 551.9,
+      "end": 553.9,
+      "text": "And yes, we will react in this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 553.9,
+      "end": 555.9,
+      "text": "Sorry for the spoilers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 555.9,
+      "end": 557.9,
+      "text": "So this is ES7 plus"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 557.9,
+      "end": 559.9,
+      "text": "react redux, react native snippets."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 559.9,
+      "end": 561.9,
+      "text": "This extension which gives you the react snippets."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 561.9,
+      "end": 563.9,
+      "text": "We will use it only when we will react."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 563.9,
+      "end": 565.9,
+      "text": "We will not install it for now."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 565.9,
+      "end": 567.9,
+      "text": "But the most important"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 567.9,
+      "end": 569.9,
+      "text": "extension is"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 569.9,
+      "end": 571.9,
+      "text": "live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 571.9,
+      "end": 573.9,
+      "text": "We will install this live preview extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 573.9,
+      "end": 575.9,
+      "text": "Because it is a very useful extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 575.9,
+      "end": 577.9,
+      "text": "I have told you most of the extensions."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 577.9,
+      "end": 579.9,
+      "text": "They help you to change"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 579.9,
+      "end": 581.9,
+      "text": "the look and feel of vscode."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 581.9,
+      "end": 583.9,
+      "text": "But today I am telling you"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 583.9,
+      "end": 585.9,
+      "text": "live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 585.9,
+      "end": 587.9,
+      "text": "Let's come to our HTML CSS"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 587.9,
+      "end": 589.9,
+      "text": "JavaScript files."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 589.9,
+      "end": 591.9,
+      "text": "This is our HTML CSS"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 591.9,
+      "end": 593.9,
+      "text": "JavaScript files."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 593.9,
+      "end": 595.9,
+      "text": "This is a code which tells"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 595.9,
+      "end": 597.9,
+      "text": "the website"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 597.9,
+      "end": 599.9,
+      "text": "how to look."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 599.9,
+      "end": 601.9,
+      "text": "I am telling you, I should have a document in the title."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 601.9,
+      "end": 603.9,
+      "text": "I will write here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 603.9,
+      "end": 605.9,
+      "text": "Harry's first website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 605.9,
+      "end": 607.9,
+      "text": "The first website of Harry's course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 607.9,
+      "end": 609.9,
+      "text": "The first website of the course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 609.9,
+      "end": 611.9,
+      "text": "Harry's first website will be a lie."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 611.9,
+      "end": 613.9,
+      "text": "You can write your name in it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 613.9,
+      "end": 615.9,
+      "text": "The name is your key first website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 615.9,
+      "end": 617.9,
+      "text": "If I write in the body"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 617.9,
+      "end": 619.9,
+      "text": "this is my first website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 619.9,
+      "end": 621.9,
+      "text": "Everyone write congratulations in the comments."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 621.9,
+      "end": 623.9,
+      "text": "The first website of the engine."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 623.9,
+      "end": 625.9,
+      "text": "Everyone write congratulations."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 625.9,
+      "end": 627.9,
+      "text": "Congratulations for my first website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 627.9,
+      "end": 629.9,
+      "text": "Congratulations to each other."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 629.9,
+      "end": 631.9,
+      "text": "Make a mood in the comment section."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 631.9,
+      "end": 633.9,
+      "text": "I also come in the comment section."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 633.9,
+      "end": 635.9,
+      "text": "I give my heart to everyone."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 635.9,
+      "end": 637.9,
+      "text": "Now let's see how it"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 637.9,
+      "end": 639.9,
+      "text": "is done."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 639.9,
+      "end": 641.9,
+      "text": "There are two ways to see."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 641.9,
+      "end": 643.9,
+      "text": "We have installed live server."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 643.9,
+      "end": 645.9,
+      "text": "Live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 645.9,
+      "end": 647.9,
+      "text": "Microsoft has released live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 647.9,
+      "end": 649.9,
+      "text": "I will recommend the latest extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 649.9,
+      "end": 651.9,
+      "text": "This is also live server."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 651.9,
+      "end": 653.9,
+      "text": "But I am not going to run live server."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 653.9,
+      "end": 655.9,
+      "text": "I am going to use live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 655.9,
+      "end": 657.9,
+      "text": "You can see this icon here after installing live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 657.9,
+      "end": 659.9,
+      "text": "You will click on it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 659.9,
+      "end": 661.9,
+      "text": "Your website will look something like this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 661.9,
+      "end": 663.9,
+      "text": "Now you will say, I want to see this website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 663.9,
+      "end": 665.9,
+      "text": "Because my website"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 665.9,
+      "end": 667.9,
+      "text": "will look in the browser."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 667.9,
+      "end": 669.9,
+      "text": "If you want to see it in the browser."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 669.9,
+      "end": 671.9,
+      "text": "Click here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 671.9,
+      "end": 673.9,
+      "text": "Open in the browser and it will open in the browser."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 673.9,
+      "end": 675.9,
+      "text": "I will tell you a fun thing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 675.9,
+      "end": 677.9,
+      "text": "You can close it from here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 677.9,
+      "end": 679.9,
+      "text": "You can write here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 679.9,
+      "end": 681.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 681.9,
+      "end": 683.9,
+      "text": "You can write."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 683.9,
+      "end": 685.9,
+      "text": "I am praising my course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 685.9,
+      "end": 687.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 687.9,
+      "end": 689.9,
+      "text": "I have written here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 689.9,
+      "end": 691.9,
+      "text": "You have noticed one thing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 691.9,
+      "end": 693.9,
+      "text": "I have not reloaded this website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 693.9,
+      "end": 695.9,
+      "text": "But after that,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 695.9,
+      "end": 697.9,
+      "text": "I have updated it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 697.9,
+      "end": 699.9,
+      "text": "Which I had written in this code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 699.9,
+      "end": 701.9,
+      "text": "I mean, I will write anything here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 701.9,
+      "end": 703.9,
+      "text": "Without reloading it will be updated."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 703.9,
+      "end": 705.9,
+      "text": "Will it happen or not?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 705.9,
+      "end": 707.9,
+      "text": "Play it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 707.9,
+      "end": 709.9,
+      "text": "It should happen."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 709.9,
+      "end": 711.9,
+      "text": "It will happen."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 711.9,
+      "end": 713.9,
+      "text": "This is my first website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 713.9,
+      "end": 715.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 715.9,
+      "end": 717.9,
+      "text": "Now I will write here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 717.9,
+      "end": 719.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 719.9,
+      "end": 721.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 721.9,
+      "end": 723.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 723.9,
+      "end": 725.9,
+      "text": "You have seen here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 725.9,
+      "end": 727.9,
+      "text": "How this extension will help us."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 727.9,
+      "end": 729.9,
+      "text": "If you reload it will make no difference."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 729.9,
+      "end": 731.9,
+      "text": "Because it is being reloaded live."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 731.9,
+      "end": 733.9,
+      "text": "There are two things."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 733.9,
+      "end": 735.9,
+      "text": "Sometimes we want our page"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 735.9,
+      "end": 737.9,
+      "text": "to be here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 737.9,
+      "end": 739.9,
+      "text": "I will close it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 739.9,
+      "end": 741.9,
+      "text": "So that you can see the white code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 741.9,
+      "end": 743.9,
+      "text": "Sometimes we want our code to be here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 743.9,
+      "end": 745.9,
+      "text": "Because we want to see"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 745.9,
+      "end": 747.9,
+      "text": "its live preview."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 747.9,
+      "end": 749.9,
+      "text": "I am writing anything."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 749.9,
+      "end": 751.9,
+      "text": "The course of Harry Bhai is good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 751.9,
+      "end": 753.9,
+      "text": "I will write here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 753.9,
+      "end": 755.9,
+      "text": "I can write many things here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 755.9,
+      "end": 757.9,
+      "text": "I will write here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 757.9,
+      "end": 759.9,
+      "text": "I can make it smaller."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 759.9,
+      "end": 761.9,
+      "text": "I will see the live update here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 761.9,
+      "end": 763.9,
+      "text": "If you have seen my old videos"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 763.9,
+      "end": 765.9,
+      "text": "then I have used this extension."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 765.9,
+      "end": 767.9,
+      "text": "This extension was not there."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 767.9,
+      "end": 769.9,
+      "text": "I did not know."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 769.9,
+      "end": 771.9,
+      "text": "There is something new."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 771.9,
+      "end": 773.9,
+      "text": "But this is something that you should use."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 773.9,
+      "end": 775.9,
+      "text": "Because I use AC in my daily life."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 775.9,
+      "end": 777.9,
+      "text": "I do web development."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 777.9,
+      "end": 779.9,
+      "text": "Many people asked me"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 779.9,
+      "end": 781.9,
+      "text": "do you also do web development?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 781.9,
+      "end": 783.9,
+      "text": "I do it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 783.9,
+      "end": 785.9,
+      "text": "I make websites."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 785.9,
+      "end": 787.9,
+      "text": "I don't make videos."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 787.9,
+      "end": 789.9,
+      "text": "I make websites."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 789.9,
+      "end": 791.9,
+      "text": "I make websites."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 791.9,
+      "end": 793.9,
+      "text": "All the codes I am writing"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 793.9,
+      "end": 795.9,
+      "text": "will be available on the Github."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 795.9,
+      "end": 797.9,
+      "text": "You will find the code"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 797.9,
+      "end": 799.9,
+      "text": "in the video description."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 799.9,
+      "end": 801.9,
+      "text": "You will find the code"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 801.9,
+      "end": 803.9,
+      "text": "in the video description."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 803.9,
+      "end": 805.9,
+      "text": "I will close it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 805.9,
+      "end": 807.9,
+      "text": "Because my preview is here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 807.9,
+      "end": 809.9,
+      "text": "I have talked a lot about it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 809.9,
+      "end": 811.9,
+      "text": "I talked a lot about it in the previous video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 811.9,
+      "end": 813.9,
+      "text": "I will tell you how to link these three."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 813.9,
+      "end": 815.9,
+      "text": "You can make index.html here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 815.9,
+      "end": 817.9,
+      "text": "You can see the title here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 817.9,
+      "end": 819.9,
+      "text": "Look here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 819.9,
+      "end": 821.9,
+      "text": "The first website of Harry's course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 821.9,
+      "end": 823.9,
+      "text": "I know that I will do the course of Sigma Web Development."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 823.9,
+      "end": 825.9,
+      "text": "This will be changed."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 825.9,
+      "end": 827.9,
+      "text": "Sigma Web Development"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 827.9,
+      "end": 829.9,
+      "text": "Sigma Web Development"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 829.9,
+      "end": 831.9,
+      "text": "Sigma Web Development"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 831.9,
+      "end": 833.9,
+      "text": "The course is written here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 833.9,
+      "end": 835.9,
+      "text": "You can see that it has been updated."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 835.9,
+      "end": 837.9,
+      "text": "It will be updated live."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 837.9,
+      "end": 839.9,
+      "text": "Now I want"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 839.9,
+      "end": 841.9,
+      "text": "the background to be red."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 841.9,
+      "end": 843.9,
+      "text": "This is how CSS works."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 843.9,
+      "end": 845.9,
+      "text": "I can write here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 845.9,
+      "end": 847.9,
+      "text": "Body and background color"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 847.9,
+      "end": 849.9,
+      "text": "Red."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 849.9,
+      "end": 851.9,
+      "text": "This is the syntax of CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 851.9,
+      "end": 853.9,
+      "text": "I will read the CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 853.9,
+      "end": 855.9,
+      "text": "Don't worry."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 855.9,
+      "end": 857.9,
+      "text": "This is CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 857.9,
+      "end": 859.9,
+      "text": "It reds the color of the body."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 859.9,
+      "end": 861.9,
+      "text": "Look here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 861.9,
+      "end": 863.9,
+      "text": "Will the color of the body be red or not?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 863.9,
+      "end": 865.9,
+      "text": "I will tell the beginners that it will not be red."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 865.9,
+      "end": 867.9,
+      "text": "Why not?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 867.9,
+      "end": 869.9,
+      "text": "This HTML file is also running."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 869.9,
+      "end": 871.9,
+      "text": "I don't know about this CSS file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 871.9,
+      "end": 873.9,
+      "text": "What is going on in my house?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 873.9,
+      "end": 875.9,
+      "text": "What do I know about my neighbor?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 875.9,
+      "end": 877.9,
+      "text": "I made lentils here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 877.9,
+      "end": 879.9,
+      "text": "I expect my neighbor to make rice."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 879.9,
+      "end": 881.9,
+      "text": "I expect"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 881.9,
+      "end": 883.9,
+      "text": "that I will eat it together."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 883.9,
+      "end": 885.9,
+      "text": "You can eat it sometimes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 885.9,
+      "end": 887.9,
+      "text": "But I don't know what to say."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 887.9,
+      "end": 889.9,
+      "text": "You will have to link it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 889.9,
+      "end": 891.9,
+      "text": "You will have to go and tell your neighbor"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 891.9,
+      "end": 893.9,
+      "text": "that you will eat it together."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 893.9,
+      "end": 895.9,
+      "text": "I am making lentils."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 895.9,
+      "end": 897.9,
+      "text": "You will have a handshake here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 897.9,
+      "end": 899.9,
+      "text": "How will that handshake be?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 899.9,
+      "end": 901.9,
+      "text": "You will tell the CSS file in HTML."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 901.9,
+      "end": 903.9,
+      "text": "There is a link tag."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 903.9,
+      "end": 905.9,
+      "text": "You will know the reason for not using Notepad."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 905.9,
+      "end": 907.9,
+      "text": "As soon as I write the link,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 907.9,
+      "end": 909.9,
+      "text": "I will select the link colon CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 909.9,
+      "end": 911.9,
+      "text": "Look here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 911.9,
+      "end": 913.9,
+      "text": "I have done half of the work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 913.9,
+      "end": 915.9,
+      "text": "I have to type manually in Notepad."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 915.9,
+      "end": 917.9,
+      "text": "This is the syntax of HTML."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 917.9,
+      "end": 919.9,
+      "text": "I have to write it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 919.9,
+      "end": 921.9,
+      "text": "This is my name."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 921.9,
+      "end": 923.9,
+      "text": "This is the CSS file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 923.9,
+      "end": 925.9,
+      "text": "This is the CSS file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 925.9,
+      "end": 927.9,
+      "text": "If it is called Harry.CSS,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 927.9,
+      "end": 929.9,
+      "text": "I would write Harry.CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 929.9,
+      "end": 931.9,
+      "text": "Guess what?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 931.9,
+      "end": 933.9,
+      "text": "My background is red."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 933.9,
+      "end": 935.9,
+      "text": "If I want the color to be white,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 935.9,
+      "end": 937.9,
+      "text": "I can write color text."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 937.9,
+      "end": 939.9,
+      "text": "I have to write color white."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 939.9,
+      "end": 941.9,
+      "text": "This is white."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 941.9,
+      "end": 943.9,
+      "text": "The valid CSS syntax is white."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 943.9,
+      "end": 945.9,
+      "text": "We will talk about it later."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 945.9,
+      "end": 947.9,
+      "text": "This is our CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 947.9,
+      "end": 949.9,
+      "text": "How will JavaScript work?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 949.9,
+      "end": 951.9,
+      "text": "I will write"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 951.9,
+      "end": 953.9,
+      "text": "Alert."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 953.9,
+      "end": 955.9,
+      "text": "I will write"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 955.9,
+      "end": 957.9,
+      "text": "Welcome to"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 957.9,
+      "end": 959.9,
+      "text": "Sigma Web Development"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 959.9,
+      "end": 961.9,
+      "text": "course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 961.9,
+      "end": 963.9,
+      "text": "What will be the alert?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 963.9,
+      "end": 965.9,
+      "text": "I will tell you that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 965.9,
+      "end": 967.9,
+      "text": "this syntax is absolutely correct."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 967.9,
+      "end": 969.9,
+      "text": "There is no problem in the syntax."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 969.9,
+      "end": 971.9,
+      "text": "I will read JavaScript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 971.9,
+      "end": 973.9,
+      "text": "Don't worry."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 973.9,
+      "end": 975.9,
+      "text": "This is the code of JavaScript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 975.9,
+      "end": 977.9,
+      "text": "It will be very simple."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 977.9,
+      "end": 979.9,
+      "text": "Why didn't you do it?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 979.9,
+      "end": 981.9,
+      "text": "Is my computer broken?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 981.9,
+      "end": 983.9,
+      "text": "No, my computer is absolutely correct."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 983.9,
+      "end": 985.9,
+      "text": "I want to tell you that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 985.9,
+      "end": 987.9,
+      "text": "I have to include the script."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 987.9,
+      "end": 989.9,
+      "text": "Let's include the script from the body."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 989.9,
+      "end": 991.9,
+      "text": "As soon as I will include the script,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 991.9,
+      "end": 993.9,
+      "text": "I will write it in SRC."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 993.9,
+      "end": 995.9,
+      "text": "How did I write it?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 995.9,
+      "end": 997.9,
+      "text": "I have written script."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 997.9,
+      "end": 999.9,
+      "text": "I have written script."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 999.9,
+      "end": 1001.9,
+      "text": "Amit abbreviation."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1001.9,
+      "end": 1003.9,
+      "text": "What is amit?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1003.9,
+      "end": 1005.9,
+      "text": "It is a plugin that is built in VS Code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1005.9,
+      "end": 1007.9,
+      "text": "You will automatically complete"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1007.9,
+      "end": 1009.9,
+      "text": "the way you select."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1009.9,
+      "end": 1011.9,
+      "text": "I am writing script."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1011.9,
+      "end": 1013.9,
+      "text": "I am selecting the column SRC."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1013.9,
+      "end": 1015.9,
+      "text": "I want to give a source file."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1015.9,
+      "end": 1017.9,
+      "text": "You can type it manually."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1017.9,
+      "end": 1019.9,
+      "text": "But the suggestions you are getting here"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1019.9,
+      "end": 1021.9,
+      "text": "are the powers to write your code."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1021.9,
+      "end": 1023.9,
+      "text": "They make you a great developer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1023.9,
+      "end": 1025.9,
+      "text": "And they increase your powers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1025.9,
+      "end": 1027.9,
+      "text": "So that you can't come in trouble."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1027.9,
+      "end": 1029.9,
+      "text": "And as soon as possible,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1029.9,
+      "end": 1031.9,
+      "text": "your Azure developer can be atrocious."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1031.9,
+      "end": 1033.9,
+      "text": "SRC is equal to"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1033.9,
+      "end": 1035.9,
+      "text": "script."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1035.9,
+      "end": 1037.9,
+      "text": "As you can see here, I have included it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1037.9,
+      "end": 1039.9,
+      "text": "Now I will come here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1039.9,
+      "end": 1041.9,
+      "text": "Welcome to the Sigma Web Development Course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1041.9,
+      "end": 1043.9,
+      "text": "All of you write in the comment."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1043.9,
+      "end": 1045.9,
+      "text": "I am atrocious."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1045.9,
+      "end": 1047.9,
+      "text": "Because I know that you are atrocious"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1047.9,
+      "end": 1049.9,
+      "text": "by looking at this box."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1049.9,
+      "end": 1051.9,
+      "text": "Now you are atrocious."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1051.9,
+      "end": 1053.9,
+      "text": "I will reload it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1053.9,
+      "end": 1055.9,
+      "text": "As soon as I will visit this website,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1055.9,
+      "end": 1057.9,
+      "text": "I will get to see an alert."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1057.9,
+      "end": 1059.9,
+      "text": "It is called alert."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1059.9,
+      "end": 1061.9,
+      "text": "I will tell you what is Javascript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1061.9,
+      "end": 1063.9,
+      "text": "Don't say that you didn't tell me."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1063.9,
+      "end": 1065.9,
+      "text": "I don't want to start weirdly."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1065.9,
+      "end": 1067.9,
+      "text": "I will finish the HTML and then Javascript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1067.9,
+      "end": 1069.9,
+      "text": "So don't worry at all."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1069.9,
+      "end": 1071.9,
+      "text": "And keep in mind whatever best practices"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1071.9,
+      "end": 1073.9,
+      "text": "I am telling you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1073.9,
+      "end": 1075.9,
+      "text": "Because whatever I am telling you"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1075.9,
+      "end": 1077.9,
+      "text": "is coming from my experience."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1077.9,
+      "end": 1079.9,
+      "text": "It is coming from my time experience."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1079.9,
+      "end": 1081.9,
+      "text": "And it will definitely help you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1081.9,
+      "end": 1083.9,
+      "text": "Like I said, you can use the live server."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1083.9,
+      "end": 1085.9,
+      "text": "Nothing wrong in that."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1085.9,
+      "end": 1087.9,
+      "text": "Use the live preview from Microsoft."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1087.9,
+      "end": 1089.9,
+      "text": "Write sigma batch op in the comment."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1089.9,
+      "end": 1091.9,
+      "text": "If you are enjoying the course,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1091.9,
+      "end": 1093.9,
+      "text": "write sigma batch op in the comment."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1093.9,
+      "end": 1095.9,
+      "text": "It will be fun to see."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1095.9,
+      "end": 1097.9,
+      "text": "It is free course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1097.9,
+      "end": 1099.9,
+      "text": "So write sigma course op."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1099.9,
+      "end": 1101.9,
+      "text": "Many people have commented in the last video"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1101.9,
+      "end": 1103.9,
+      "text": "that how to do this mouse wheel."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1103.9,
+      "end": 1105.9,
+      "text": "So you have to go to the settings."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1105.9,
+      "end": 1107.9,
+      "text": "You have to write mouse wheel."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1107.9,
+      "end": 1109.9,
+      "text": "And here you have to check"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1109.9,
+      "end": 1111.9,
+      "text": "editor mouse wheel zoom."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1111.9,
+      "end": 1113.9,
+      "text": "Then you have to press control."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1113.9,
+      "end": 1115.9,
+      "text": "I have pressed control here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1115.9,
+      "end": 1117.9,
+      "text": "I will be able to zoom in."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1117.9,
+      "end": 1119.9,
+      "text": "And if I right click on command palette"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1119.9,
+      "end": 1121.9,
+      "text": "then I can toggle screencast mode."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1121.9,
+      "end": 1123.9,
+      "text": "So whatever I am writing here"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1123.9,
+      "end": 1125.9,
+      "text": "you will get to see."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1125.9,
+      "end": 1127.9,
+      "text": "I have not toggled screencast mode in this video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1127.9,
+      "end": 1129.9,
+      "text": "Because you already know what type I am typing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1129.9,
+      "end": 1131.9,
+      "text": "So I can toggle screencast mode"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1131.9,
+      "end": 1133.9,
+      "text": "or I can turn it on."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1133.9,
+      "end": 1135.9,
+      "text": "So that I can give you all the things I am doing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1135.9,
+      "end": 1137.9,
+      "text": "In the last video we talked"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1137.9,
+      "end": 1139.9,
+      "text": "about how websites work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1139.9,
+      "end": 1141.9,
+      "text": "And what we did"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1141.9,
+      "end": 1143.9,
+      "text": "you understood very well."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1143.9,
+      "end": 1145.9,
+      "text": "I will take an example of iPhone 15 Pro Max."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1145.9,
+      "end": 1147.9,
+      "text": "And I will show you by ordering"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1147.9,
+      "end": 1149.9,
+      "text": "how the client-server interaction will be"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1149.9,
+      "end": 1151.9,
+      "text": "whenever a user"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1151.9,
+      "end": 1153.9,
+      "text": "orders an iPhone."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1153.9,
+      "end": 1155.9,
+      "text": "So you will find it interesting."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1155.9,
+      "end": 1157.9,
+      "text": "I will show you here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1157.9,
+      "end": 1159.9,
+      "text": "So guys how the website works here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1159.9,
+      "end": 1161.9,
+      "text": "I have matched it on Apple.com."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1161.9,
+      "end": 1163.9,
+      "text": "Now that Apple.com is a website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1163.9,
+      "end": 1165.9,
+      "text": "Data from their servers"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1165.9,
+      "end": 1167.9,
+      "text": "will come here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1167.9,
+      "end": 1169.9,
+      "text": "All the HTML files."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1169.9,
+      "end": 1171.9,
+      "text": "I will quickly click on pre-order."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1171.9,
+      "end": 1173.9,
+      "text": "And after that I will simply"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1173.9,
+      "end": 1175.9,
+      "text": "when I am recording"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1175.9,
+      "end": 1177.9,
+      "text": "it is not even there by the way."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1177.9,
+      "end": 1179.9,
+      "text": "Because it will come by September."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1179.9,
+      "end": 1181.9,
+      "text": "I will select 15 Pro Max."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1181.9,
+      "end": 1183.9,
+      "text": "Let's take any color."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1183.9,
+      "end": 1185.9,
+      "text": "Let's take Black Titanium."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1185.9,
+      "end": 1187.9,
+      "text": "Let's take 250GB."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1187.9,
+      "end": 1189.9,
+      "text": "Let's take no trading."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1189.9,
+      "end": 1191.9,
+      "text": "Let's take no Apple coverage."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1191.9,
+      "end": 1193.9,
+      "text": "After this you can see"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1193.9,
+      "end": 1195.9,
+      "text": "what they have done here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1195.9,
+      "end": 1197.9,
+      "text": "Their server communication is going on."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1197.9,
+      "end": 1199.9,
+      "text": "After that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1199.9,
+      "end": 1201.9,
+      "text": "this is our original website."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1201.9,
+      "end": 1203.9,
+      "text": "On which we were working."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1203.9,
+      "end": 1205.9,
+      "text": "I will quickly check out here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1205.9,
+      "end": 1207.9,
+      "text": "I will continue as a guest."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1207.9,
+      "end": 1209.9,
+      "text": "Let me show you something interesting."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1209.9,
+      "end": 1211.9,
+      "text": "I will click on inspect and network."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1211.9,
+      "end": 1213.9,
+      "text": "Look at the two and four communication"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1213.9,
+      "end": 1215.9,
+      "text": "is going on with Apple's servers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1215.9,
+      "end": 1217.9,
+      "text": "Which means that here"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1217.9,
+      "end": 1219.9,
+      "text": "as I am doing actions here"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1219.9,
+      "end": 1221.9,
+      "text": "the JavaScript is communicating"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1221.9,
+      "end": 1223.9,
+      "text": "the server and there"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1223.9,
+      "end": 1225.9,
+      "text": "the appropriate action server is taking."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1225.9,
+      "end": 1227.9,
+      "text": "And I am sending the data."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1227.9,
+      "end": 1229.9,
+      "text": "I will name it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1229.9,
+      "end": 1231.9,
+      "text": "It will deliver on 19th October."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1231.9,
+      "end": 1233.9,
+      "text": "I will tell you the update when it comes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1233.9,
+      "end": 1235.9,
+      "text": "Everything is fine."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1235.9,
+      "end": 1237.9,
+      "text": "Terms and conditions."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1237.9,
+      "end": 1239.9,
+      "text": "Places your order."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1239.9,
+      "end": 1241.9,
+      "text": "Places your order."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1241.9,
+      "end": 1243.9,
+      "text": "Like the video because I will"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1243.9,
+      "end": 1245.9,
+      "text": "order iPhones to explain the web development."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1245.9,
+      "end": 1247.9,
+      "text": "Here we have OTP."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1247.9,
+      "end": 1249.9,
+      "text": "I will confirm it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1249.9,
+      "end": 1251.9,
+      "text": "OTP and my purchase is done here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1251.9,
+      "end": 1253.9,
+      "text": "The goal is that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1253.9,
+      "end": 1255.9,
+      "text": "I have requested"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1255.9,
+      "end": 1257.9,
+      "text": "something from the server."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1257.9,
+      "end": 1259.9,
+      "text": "I said give me an iPhone 15"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1259.9,
+      "end": 1261.9,
+      "text": "Pro Max."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1261.9,
+      "end": 1263.9,
+      "text": "So the communication"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1263.9,
+      "end": 1265.9,
+      "text": "is between the server and the client."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1265.9,
+      "end": 1267.9,
+      "text": "This is through JavaScript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1267.9,
+      "end": 1269.9,
+      "text": "Load the page."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1269.9,
+      "end": 1271.9,
+      "text": "Like you saw I selected iPhone here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1271.9,
+      "end": 1273.9,
+      "text": "After that I clicked on different things."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1273.9,
+      "end": 1275.9,
+      "text": "So all those things are"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1275.9,
+      "end": 1277.9,
+      "text": "the side of the JavaScript."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1277.9,
+      "end": 1279.9,
+      "text": "The styling is the side of the CSS."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1279.9,
+      "end": 1281.9,
+      "text": "And what is written here"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1281.9,
+      "end": 1283.9,
+      "text": "is HTML."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1283.9,
+      "end": 1285.9,
+      "text": "You will remember the example."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1285.9,
+      "end": 1287.9,
+      "text": "And if you get a call, I will show it to you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1287.9,
+      "end": 1289.9,
+      "text": "A lot of people will say that it is free."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1289.9,
+      "end": 1291.9,
+      "text": "I will show this phone when it comes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1291.9,
+      "end": 1293.9,
+      "text": "I will do it in front of you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1293.9,
+      "end": 1295.9,
+      "text": "This is how your websites work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1295.9,
+      "end": 1297.9,
+      "text": "It communicates with the client server."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1297.9,
+      "end": 1299.9,
+      "text": "I hope you understood from this example."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1299.9,
+      "end": 1301.9,
+      "text": "Tell me in the comment section"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1301.9,
+      "end": 1303.9,
+      "text": "if I want to give away this iPhone."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1303.9,
+      "end": 1305.9,
+      "text": "What will be the best thing?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1305.9,
+      "end": 1307.9,
+      "text": "You will also know that I have"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1307.9,
+      "end": 1309.9,
+      "text": "made a genuine giveaway."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1309.9,
+      "end": 1311.9,
+      "text": "You tell me in the comment section."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1311.9,
+      "end": 1313.9,
+      "text": "Now I want to tell you"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1313.9,
+      "end": 1315.9,
+      "text": "where you will get the notes and cheats."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1315.9,
+      "end": 1317.9,
+      "text": "If you go to codevidary.com"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1317.9,
+      "end": 1319.9,
+      "text": "you will get the notes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1319.9,
+      "end": 1321.9,
+      "text": "And you can download the notes here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1321.9,
+      "end": 1323.9,
+      "text": "With that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1323.9,
+      "end": 1325.9,
+      "text": "you will get to see the cheats."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1325.9,
+      "end": 1327.9,
+      "text": "For example, if I want to access"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1327.9,
+      "end": 1329.9,
+      "text": "the HTML cheats,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1329.9,
+      "end": 1331.9,
+      "text": "I can access the cheats here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1331.9,
+      "end": 1333.9,
+      "text": "All the elements are here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1333.9,
+      "end": 1335.9,
+      "text": "But in this course, I will tell you"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1335.9,
+      "end": 1337.9,
+      "text": "about all the elements."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1337.9,
+      "end": 1339.9,
+      "text": "With that if you want to download"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1339.9,
+      "end": 1341.9,
+      "text": "PDF notes from here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1341.9,
+      "end": 1343.9,
+      "text": "You can download PDF notes."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1343.9,
+      "end": 1345.9,
+      "text": "I have written it in handwritten."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1345.9,
+      "end": 1347.9,
+      "text": "It will be fun to read."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1347.9,
+      "end": 1349.9,
+      "text": "I will tell you everything in this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1349.9,
+      "end": 1351.9,
+      "text": "But if you download the notes,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1351.9,
+      "end": 1353.9,
+      "text": "you will have more fun."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1353.9,
+      "end": 1355.9,
+      "text": "I will make your learning experience"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1355.9,
+      "end": 1357.9,
+      "text": "so that you will also say that it was fun."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1357.9,
+      "end": 1359.9,
+      "text": "Now I want you all to do"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1359.9,
+      "end": 1361.9,
+      "text": "an initial review of this course"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1361.9,
+      "end": 1363.9,
+      "text": "in this first video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1363.9,
+      "end": 1365.9,
+      "text": "I want all of you to go to this video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1365.9,
+      "end": 1367.9,
+      "text": "Go to this video and post"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1367.9,
+      "end": 1369.9,
+      "text": "the first video in the comment section."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1369.9,
+      "end": 1371.9,
+      "text": "Let me know"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1371.9,
+      "end": 1373.9,
+      "text": "how you liked this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1373.9,
+      "end": 1375.9,
+      "text": "And give me 5 stars."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1375.9,
+      "end": 1377.9,
+      "text": "I will tell you about the initial review."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1377.9,
+      "end": 1379.9,
+      "text": "I know that the course is not over yet."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1379.9,
+      "end": 1381.9,
+      "text": "But what quality and all these things"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1381.9,
+      "end": 1383.9,
+      "text": "are commenting on you in the first video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1383.9,
+      "end": 1385.9,
+      "text": "If you do this, I will like it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1385.9,
+      "end": 1387.9,
+      "text": "Go to the first video and"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1387.9,
+      "end": 1389.9,
+      "text": "rate this course. Now we will talk"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1389.9,
+      "end": 1391.9,
+      "text": "about how you can earn money"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1391.9,
+      "end": 1393.9,
+      "text": "after doing this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1393.9,
+      "end": 1395.9,
+      "text": "The first way to earn money from web development"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1395.9,
+      "end": 1397.9,
+      "text": "is very simple. You do freelance."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1397.9,
+      "end": 1399.9,
+      "text": "Freelance as a web developer. You make websites."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1399.9,
+      "end": 1401.9,
+      "text": "There are many websites"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1401.9,
+      "end": 1403.9,
+      "text": "that you can make."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1403.9,
+      "end": 1405.9,
+      "text": "And you will get a lot of money by making them."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1405.9,
+      "end": 1407.9,
+      "text": "Many people integrate APIs."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1407.9,
+      "end": 1409.9,
+      "text": "And by integrating APIs,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1409.9,
+      "end": 1411.9,
+      "text": "many people earn a lot of money."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1411.9,
+      "end": 1413.9,
+      "text": "Many people say that chat GBT is here."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1413.9,
+      "end": 1415.9,
+      "text": "Then nothing will happen."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1415.9,
+      "end": 1417.9,
+      "text": "But it is not true."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1417.9,
+      "end": 1419.9,
+      "text": "Making a website for chat GBT"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1419.9,
+      "end": 1421.9,
+      "text": "is easier than me."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1421.9,
+      "end": 1423.9,
+      "text": "And when you use chat GBT"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1423.9,
+      "end": 1425.9,
+      "text": "you become a chat developer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1427.9,
+      "end": 1429.9,
+      "text": "So use chat GBT"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1429.9,
+      "end": 1431.9,
+      "text": "more and more."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1431.9,
+      "end": 1433.9,
+      "text": "And you can save your time."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1433.9,
+      "end": 1435.9,
+      "text": "In fact, let me tell you the truth."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1435.9,
+      "end": 1437.9,
+      "text": "Ever since the chat GBT came, I have been able to deliver"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1437.9,
+      "end": 1439.9,
+      "text": "my freelancing clients."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1439.9,
+      "end": 1441.9,
+      "text": "I had to make all the websites from the beginning."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1441.9,
+      "end": 1443.9,
+      "text": "I do more than half of the work with chat GBT."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1443.9,
+      "end": 1445.9,
+      "text": "And the work that can't be done with chat GBT"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1445.9,
+      "end": 1447.9,
+      "text": "I do. Finally, I package it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1447.9,
+      "end": 1449.9,
+      "text": "And I don't have to answer anyone"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1449.9,
+      "end": 1451.9,
+      "text": "what I used with chat GBT"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1451.9,
+      "end": 1453.9,
+      "text": "You can deliver everything very easily."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1453.9,
+      "end": 1455.9,
+      "text": "Use chat GBT."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1455.9,
+      "end": 1457.9,
+      "text": "You can't do anything with chat GBT."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1457.9,
+      "end": 1459.9,
+      "text": "You have to use chat GBT."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1459.9,
+      "end": 1461.9,
+      "text": "And after that, you have to make websites"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1461.9,
+      "end": 1463.9,
+      "text": "and deliver freelance clients."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1463.9,
+      "end": 1465.9,
+      "text": "From where will you meet freelancing clients?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1465.9,
+      "end": 1467.9,
+      "text": "You can go to a website like Fiverr."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1467.9,
+      "end": 1469.9,
+      "text": "Yes, I know it is difficult to get work on Fiverr."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1469.9,
+      "end": 1471.9,
+      "text": "But you can go to the buyer request."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1471.9,
+      "end": 1473.9,
+      "text": "There is a buyer request option in Fiverr."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1473.9,
+      "end": 1475.9,
+      "text": "You can do research."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1475.9,
+      "end": 1477.9,
+      "text": "If you go here, you can match with buyer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1477.9,
+      "end": 1479.9,
+      "text": "If I show you images,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1479.9,
+      "end": 1481.9,
+      "text": "You can give your pitch to the buyer request."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1481.9,
+      "end": 1483.9,
+      "text": "You can give your pitch to the buyer request."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1483.9,
+      "end": 1485.9,
+      "text": "You can start your work"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1485.9,
+      "end": 1487.9,
+      "text": "to do this work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1487.9,
+      "end": 1489.9,
+      "text": "You will get a good review on your gig."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1489.9,
+      "end": 1491.9,
+      "text": "You will earn more money."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1491.9,
+      "end": 1493.9,
+      "text": "Suppose there is a gig of Fiverr."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1493.9,
+      "end": 1495.9,
+      "text": "No one has ordered on it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1495.9,
+      "end": 1497.9,
+      "text": "Then you will never get easy work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1497.9,
+      "end": 1499.9,
+      "text": "But if you agree on one gig of Fiverr."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1499.9,
+      "end": 1501.9,
+      "text": "5-6 people have ordered."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1501.9,
+      "end": 1503.9,
+      "text": "And everyone has given you 5 stars."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1503.9,
+      "end": 1505.9,
+      "text": "Then things get easier for you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1505.9,
+      "end": 1507.9,
+      "text": "Because the buyers want"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1507.9,
+      "end": 1509.9,
+      "text": "their credibility to be good."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1509.9,
+      "end": 1511.9,
+      "text": "So that they also need work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1511.9,
+      "end": 1513.9,
+      "text": "And they also want"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1513.9,
+      "end": 1515.9,
+      "text": "their money to be wasted."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1515.9,
+      "end": 1517.9,
+      "text": "You can try Fiverr"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1517.9,
+      "end": 1519.9,
+      "text": "Upwork and other freelancing websites."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1519.9,
+      "end": 1521.9,
+      "text": "But before trying,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1521.9,
+      "end": 1523.9,
+      "text": "you should come up with good websites."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1523.9,
+      "end": 1525.9,
+      "text": "And in today's date,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1525.9,
+      "end": 1527.9,
+      "text": "you can use responsive cutting edge technologies."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1527.9,
+      "end": 1529.9,
+      "text": "You can integrate 4GPT API."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1529.9,
+      "end": 1531.9,
+      "text": "You will get this kind of work."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1531.9,
+      "end": 1533.9,
+      "text": "No one will tell you to make me a design."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1533.9,
+      "end": 1535.9,
+      "text": "Make it simple."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1535.9,
+      "end": 1537.9,
+      "text": "Most of the clients don't do this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1537.9,
+      "end": 1539.9,
+      "text": "They do 4GPT today."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1539.9,
+      "end": 1541.9,
+      "text": "You can make complex websites"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1541.9,
+      "end": 1543.9,
+      "text": "and earn more money."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1543.9,
+      "end": 1545.9,
+      "text": "Another thing is get a job as a web developer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1545.9,
+      "end": 1547.9,
+      "text": "If you get a job as a web developer."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1547.9,
+      "end": 1549.9,
+      "text": "If you become a good web developer,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1549.9,
+      "end": 1551.9,
+      "text": "you will get a job."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1551.9,
+      "end": 1553.9,
+      "text": "And in fact,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1553.9,
+      "end": 1555.9,
+      "text": "senior developers' demand is increasing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1555.9,
+      "end": 1557.9,
+      "text": "And their back edge is also increasing."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1557.9,
+      "end": 1559.9,
+      "text": "People are making more money in coding."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1559.9,
+      "end": 1561.9,
+      "text": "If you are a basic developer,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1561.9,
+      "end": 1563.9,
+      "text": "then you will get 4GPT."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1563.9,
+      "end": 1565.9,
+      "text": "After this, you can sell your services."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1565.9,
+      "end": 1567.9,
+      "text": "By making an Instagram account."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1567.9,
+      "end": 1569.9,
+      "text": "If you upload any kind of images"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1569.9,
+      "end": 1571.9,
+      "text": "in an Instagram account."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1571.9,
+      "end": 1573.9,
+      "text": "And if you take a little bit of traction,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1573.9,
+      "end": 1575.9,
+      "text": "where you talk about websites,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1575.9,
+      "end": 1577.9,
+      "text": "about all these things,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1577.9,
+      "end": 1579.9,
+      "text": "then you start approaching clients."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1579.9,
+      "end": 1581.9,
+      "text": "Many clients approach me."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1581.9,
+      "end": 1583.9,
+      "text": "I am not saying that you should have a lot of followers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1583.9,
+      "end": 1585.9,
+      "text": "You can start with very less followers."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1585.9,
+      "end": 1587.9,
+      "text": "After this, you can give people 1 to 1 help."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1587.9,
+      "end": 1589.9,
+      "text": "You will also get this client on Instagram"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1589.9,
+      "end": 1591.9,
+      "text": "or on social media."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1591.9,
+      "end": 1593.9,
+      "text": "You can say at the end of your reel"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1593.9,
+      "end": 1595.9,
+      "text": "that if you want to learn anything,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1595.9,
+      "end": 1597.9,
+      "text": "then you come to my DM."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1597.9,
+      "end": 1599.9,
+      "text": "I will tell you or I will tell you."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1599.9,
+      "end": 1601.9,
+      "text": "And you get a client very easily."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1601.9,
+      "end": 1603.9,
+      "text": "Trust me if you get any help."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1603.9,
+      "end": 1605.9,
+      "text": "After this, you can sell the course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1605.9,
+      "end": 1607.9,
+      "text": "I think this course was not going to sell."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1607.9,
+      "end": 1609.9,
+      "text": "I have just uploaded it for free."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1609.9,
+      "end": 1611.9,
+      "text": "But this course was going to get paid."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1611.9,
+      "end": 1613.9,
+      "text": "The truth is this."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1613.9,
+      "end": 1615.9,
+      "text": "And whenever you get this course paid,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1615.9,
+      "end": 1617.9,
+      "text": "definitely everyone would give money for this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1617.9,
+      "end": 1619.9,
+      "text": "It is not necessary that you have to make a web development course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1619.9,
+      "end": 1621.9,
+      "text": "There are a lot of things inside."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1621.9,
+      "end": 1623.9,
+      "text": "For example, how to use 4GBT API"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1623.9,
+      "end": 1625.9,
+      "text": "make it a course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1625.9,
+      "end": 1627.9,
+      "text": "If you want to make a website,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1627.9,
+      "end": 1629.9,
+      "text": "then it will be easy to sell the course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1629.9,
+      "end": 1631.9,
+      "text": "The course economy is very huge."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1631.9,
+      "end": 1633.9,
+      "text": "Many people have contacted me"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1633.9,
+      "end": 1635.9,
+      "text": "to buy this course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1635.9,
+      "end": 1637.9,
+      "text": "I am launching this course as a paid course."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1637.9,
+      "end": 1639.9,
+      "text": "But I did not do it."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1639.9,
+      "end": 1641.9,
+      "text": "I wanted to give it free."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1641.9,
+      "end": 1643.9,
+      "text": "I had decided."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1643.9,
+      "end": 1645.9,
+      "text": "People have contacted me till the last moment."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1645.9,
+      "end": 1647.9,
+      "text": "Please don't put it for free."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1647.9,
+      "end": 1649.9,
+      "text": "You will have to write it in the comment section."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1649.9,
+      "end": 1651.9,
+      "text": "And you will have to like it too."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1651.9,
+      "end": 1653.9,
+      "text": "With this course being uploaded for free,"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1653.9,
+      "end": 1655.9,
+      "text": "many of the course sellers have been damaged."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1655.9,
+      "end": 1657.9,
+      "text": "Because when iPhone 15, 16, 19"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1657.9,
+      "end": 1659.9,
+      "text": "Pro Max is being sold for free, then who will ask BlackBerry?"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1659.9,
+      "end": 1661.9,
+      "text": "That too for paid BlackBerry."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1661.9,
+      "end": 1663.9,
+      "text": "And I am saying this because I have put in so much effort"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1663.9,
+      "end": 1665.9,
+      "text": "and put in so much experience."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1665.9,
+      "end": 1667.9,
+      "text": "I know that in the coming videos"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1667.9,
+      "end": 1669.9,
+      "text": "you will also know."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1669.9,
+      "end": 1671.9,
+      "text": "So stay tuned."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1671.9,
+      "end": 1673.9,
+      "text": "You will get a lot of things in the coming videos."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1673.9,
+      "end": 1675.9,
+      "text": "I am aware of the fact that"
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1675.9,
+      "end": 1677.9,
+      "text": "people are taking a very slow start."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1677.9,
+      "end": 1679.9,
+      "text": "But remember me."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1679.9,
+      "end": 1681.9,
+      "text": "So access the playlist."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1681.9,
+      "end": 1683.9,
+      "text": "Like the video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1683.9,
+      "end": 1685.9,
+      "text": "Thank you so much for watching this video."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1685.9,
+      "end": 1687.9,
+      "text": "And I will see you next time."
+    },
+    {
+      "number": "2",
+      "title": "Your First HTML Website",
+      "start": 1705.9,
+      "end": 1707.9,
+      "text": "Thank you."
+    }
+  ],
+  "text": " In the last video, you guys gave me a lot of love.  It's my pleasure to keep this course free.  A like is needed for this free course.  You know, when I started web development,  there was no comprehensive course of this quality.  Forget free or paid, there was no such course.  So I can understand that being free of this course  means so much for some people.  And trust me, I'll live up to the expectations.  With that said, like this video  because we are going to make our first website in this video.  In this video, I'm going to order iPhone 15 Pro Max.  Let's see what happens in the next video.  For many of you, this will be your first website in your life.  So it's going to be a lot of fun.  You guys are excited, right?  Write in the comments.  I am excited.  And I will hurt all the comments in the comments.  I will love them.  In this video, we will learn to link an HTML website with CSS and JavaScript.  Along with that, in this video, I'm going to give you guys  notes, cheat sheets, and a lot of resources.  I will tell you guys some such techniques  which I have learned in years.  And we will literally speed up your web development speed.  In this video, we will also see how to make our VS Code awesome.  Your VS Code screen will look like a killer.  In this video, I will also tell you guys  how to earn money from web development.  So let's start with full energy.  Let's roll the intro.  Music  Alright guys, so we have come to our computer screen.  Before we move on to the video,  I would like to tell you that you should access this playlist.  Secondly, we are very close to 5 million subscribers.  So if you haven't subscribed yet, then do it.  In today's video, we are going to make our first website.  As I already told you, we are going to make it.  So the first thing we are going to do is to customize our VS Code.  So this is the folder in which we started our web development series.  Now I want to give you guys the source code of this web development series.  So I am going to configure the Git.  Now it is not necessary to know about the Git for you guys.  But I am going to fire the GitHub desktop here.  And here I am going to add a new repository.  I am going to click on add, create new repository.  I am going to name it Sigma Web Dev Course.  And this is our folder.  So I am going to select this folder.  Initialize this repository with readme.  And here I am going to write source code for Sigma Web Development Course.  I am going to click on create repository.  By doing this, you will become a repository called Sigma Web Dev Course.  I am going to add all the relevant things from the first video.  So these were the two files, relevant from the first video.  So I am going to name it Video1.  Right Click New Folder.  I am going to make it Video1 here.  And I am going to move these two files in Video1 folder.  I am not pushing this video on all the Git.  This is a sample video.  You can use your sample videos.  So now whatever the source code will be, I will keep updating here.  And I will keep pushing the Git here.  How do you push the Git here?  You don't need to learn this.  But this procedure is very simple.  Why do you use the Git?  I would like to tell you that the Git is used by web developers.  Then general coders are used.  When they have to collaborate with their code with other people.  So what will happen is that you will work with many programmers.  And those programmers will collaborate with your source code.  And to do this kind of collaboration, they will also push some code.  You will also push some code.  Maybe a person is editing a file.  A person is editing a second file.  So here GitHub is used.  And what is GitHub Desktop?  GitHub Desktop is a utility to use Git.  In Git and GitHub, the difference is that Git is an open source.  But GitHub is a Microsoft-owned company.  Which uses Git and helps you to host repositories on your web interface.  In the upcoming videos, I will tell you more about Git.  But I am pushing this repository on my code with GitHub account.  The link in the description will get the repository.  So as soon as I give you the links, you will get the whole code.  And I will talk about this later.  I am making this video as a course impact.  So that absolute beginners can follow it.  So I will click on the published repository.  This code will sync with my GitHub account.  So the code that I am going to upload here will go on my GitHub account.  And it will sync.  The changes that will be here will be there.  If no one changes there, I can pull it here.  By clicking here, I can pull it here.  I will teach you all this.  I will dedicate a whole video to Git.  Don't worry at all.  I did this so that I can give you the code.  Now I will make a folder called Video2.  And I will go into this Video2 folder.  I will click Shift and open with VS Code.  So here it is open with code.  You will get this option.  If you have installed VS Code as I have said.  If you have done some changes and you haven't checked the checkbox,  which I have shown you, then you may have a problem.  So we will dismiss this notification.  Now whatever file I will make here.  For example, I will make index.html here.  And that file will also be made here.  So everyone knows about this.  I know a lot of intermediate people here who are saying that  we already know everything.  But I am making this course.  So that everyone can follow along.  So I will make three files here.  One I made here index.html.  The second file that I am going to make is style.css.  And the third file that I am going to make is script.js.  And the name of these files can be anything.  But I just want to keep these files self-explanatory.  So that they get to know what they are doing.  Index.html file.  Script.js.  Java script file.  Style.css is a style sheet.  So I made these three files here.  I will go to index.html and put the exclamation mark.  And as soon as I put the exclamation mark,  you see this code has come here.  I will click on view word wrap so that you can see the code.  Horizontal scroll bar from word wrap.  It moves away.  I checked the word wrap.  So here you see that  we will understand this code.  But for now you can understand that this code  is the code of HTML.  Let's use this to make a website.  Now let's come to the extension tab of VS Code.  In the extension tab of VS Code,  we will enhance the functionality of the extension.  To enhance the functionality of the code.  It is used.  We use the extension of the extension  to make VS Code better.  The extension of VS Code  helps us to write code.  So which extension will we use?  First of all, I will put  some extensions that  will make our VS Code killer.  If your friends have seen it,  they will say it is correct.  So I will do it quickly.  VS Code Icons.  It is an extension of VS Code Icons.  I will install it.  You will know  that whatever file you are looking at,  it has an icon.  You can see it in the video.  You can see all the icons here.  Thanks for installing VS Code Icons.  I will activate it here.  You can see  that these are our icons.  If we make a folder in the coming time.  If we make a folder, it will look like this.  These icons look good.  We will come to the Inches tab.  There are a lot of good themes that you can use.  There are some themes.  Jellyfish theme.  There are a lot of themes.  You can use these themes.  But I can only use one theme at a time.  This is the theme of default VS Code.  Which shows you  VS Code in this way.  If I change my theme,  then my VS Code will be seen in a different way.  I will show you which one I will prefer  when it comes to theme.  Let me show you the theme of GitHub.  How it looks like.  It is an official theme  given by GitHub.  It is dark.  It is light.  It is dimmed.  I think this one looks better.  Because the colors in it  are not like this one.  I will choose this one.  Because the colors here are different.  Another theme to be liked  is Jellyfish.  It looks good.  If I install it,  you can see something like this.  Jellyfish.  The material theme is also very popular.  If I use the material theme  material theme  and material theme icons.  If you have installed material theme icons,  then you can change your icons  to control the extension.  And here we have installed  many extensions.  I will also tell you how to delete  the material theme icons.  And if you want,  then you can use vscode icons.  If I want the material themes  to be deleted,  then I will delete it.  And you can see  all my extensions here.  And I want  to use this one.  And if I want,  then I can uninstall it.  And if I do uninstall,  then I have to click on reload.  Then my vscode will be reloaded.  You can customize your vscode.  I will select  my vscode icons here.  So that my icons look like this.  I like this a little.  I like Jellyfish theme a lot.  And there is another extension.  I will not install it.  But I just want to tell you.  Another extension is ES7.  When we react, you will know.  And yes, we will react in this course.  Sorry for the spoilers.  So this is ES7 plus  react redux, react native snippets.  This extension which gives you the react snippets.  We will use it only when we will react.  We will not install it for now.  But the most important  extension is  live preview.  We will install this live preview extension.  Because it is a very useful extension.  I have told you most of the extensions.  They help you to change  the look and feel of vscode.  But today I am telling you  live preview.  Let's come to our HTML CSS  JavaScript files.  This is our HTML CSS  JavaScript files.  This is a code which tells  the website  how to look.  I am telling you, I should have a document in the title.  I will write here.  Harry's first website.  The first website of Harry's course.  The first website of the course.  Harry's first website will be a lie.  You can write your name in it.  The name is your key first website.  If I write in the body  this is my first website.  Everyone write congratulations in the comments.  The first website of the engine.  Everyone write congratulations.  Congratulations for my first website.  Congratulations to each other.  Make a mood in the comment section.  I also come in the comment section.  I give my heart to everyone.  Now let's see how it  is done.  There are two ways to see.  We have installed live server.  Live preview.  Microsoft has released live preview.  I will recommend the latest extension.  This is also live server.  But I am not going to run live server.  I am going to use live preview.  You can see this icon here after installing live preview.  You will click on it.  Your website will look something like this.  Now you will say, I want to see this website.  Because my website  will look in the browser.  If you want to see it in the browser.  Click here.  Open in the browser and it will open in the browser.  I will tell you a fun thing.  You can close it from here.  You can write here.  The course of Harry Bhai is good.  You can write.  I am praising my course.  The course of Harry Bhai is good.  I have written here.  You have noticed one thing.  I have not reloaded this website.  But after that,  I have updated it.  Which I had written in this code.  I mean, I will write anything here.  Without reloading it will be updated.  Will it happen or not?  Play it.  It should happen.  It will happen.  This is my first website.  The course of Harry Bhai is good.  Now I will write here.  The course of Harry Bhai is good.  The course of Harry Bhai is good.  The course of Harry Bhai is good.  You have seen here.  How this extension will help us.  If you reload it will make no difference.  Because it is being reloaded live.  There are two things.  Sometimes we want our page  to be here.  I will close it.  So that you can see the white code.  Sometimes we want our code to be here.  Because we want to see  its live preview.  I am writing anything.  The course of Harry Bhai is good.  I will write here.  I can write many things here.  I will write here.  I can make it smaller.  I will see the live update here.  If you have seen my old videos  then I have used this extension.  This extension was not there.  I did not know.  There is something new.  But this is something that you should use.  Because I use AC in my daily life.  I do web development.  Many people asked me  do you also do web development?  I do it.  I make websites.  I don't make videos.  I make websites.  I make websites.  All the codes I am writing  will be available on the Github.  You will find the code  in the video description.  You will find the code  in the video description.  I will close it.  Because my preview is here.  I have talked a lot about it.  I talked a lot about it in the previous video.  I will tell you how to link these three.  You can make index.html here.  You can see the title here.  Look here.  The first website of Harry's course.  I know that I will do the course of Sigma Web Development.  This will be changed.  Sigma Web Development  Sigma Web Development  Sigma Web Development  The course is written here.  You can see that it has been updated.  It will be updated live.  Now I want  the background to be red.  This is how CSS works.  I can write here.  Body and background color  Red.  This is the syntax of CSS.  I will read the CSS.  Don't worry.  This is CSS.  It reds the color of the body.  Look here.  Will the color of the body be red or not?  I will tell the beginners that it will not be red.  Why not?  This HTML file is also running.  I don't know about this CSS file.  What is going on in my house?  What do I know about my neighbor?  I made lentils here.  I expect my neighbor to make rice.  I expect  that I will eat it together.  You can eat it sometimes.  But I don't know what to say.  You will have to link it.  You will have to go and tell your neighbor  that you will eat it together.  I am making lentils.  You will have a handshake here.  How will that handshake be?  You will tell the CSS file in HTML.  There is a link tag.  You will know the reason for not using Notepad.  As soon as I write the link,  I will select the link colon CSS.  Look here.  I have done half of the work.  I have to type manually in Notepad.  This is the syntax of HTML.  I have to write it.  This is my name.  This is the CSS file.  This is the CSS file.  If it is called Harry.CSS,  I would write Harry.CSS.  Guess what?  My background is red.  If I want the color to be white,  I can write color text.  I have to write color white.  This is white.  The valid CSS syntax is white.  We will talk about it later.  This is our CSS.  How will JavaScript work?  I will write  Alert.  I will write  Welcome to  Sigma Web Development  course.  What will be the alert?  I will tell you that  this syntax is absolutely correct.  There is no problem in the syntax.  I will read JavaScript.  Don't worry.  This is the code of JavaScript.  It will be very simple.  Why didn't you do it?  Is my computer broken?  No, my computer is absolutely correct.  I want to tell you that  I have to include the script.  Let's include the script from the body.  As soon as I will include the script,  I will write it in SRC.  How did I write it?  I have written script.  I have written script.  Amit abbreviation.  What is amit?  It is a plugin that is built in VS Code.  You will automatically complete  the way you select.  I am writing script.  I am selecting the column SRC.  I want to give a source file.  You can type it manually.  But the suggestions you are getting here  are the powers to write your code.  They make you a great developer.  And they increase your powers.  So that you can't come in trouble.  And as soon as possible,  your Azure developer can be atrocious.  SRC is equal to  script.  As you can see here, I have included it.  Now I will come here.  Welcome to the Sigma Web Development Course.  All of you write in the comment.  I am atrocious.  Because I know that you are atrocious  by looking at this box.  Now you are atrocious.  I will reload it.  As soon as I will visit this website,  I will get to see an alert.  It is called alert.  I will tell you what is Javascript.  Don't say that you didn't tell me.  I don't want to start weirdly.  I will finish the HTML and then Javascript.  So don't worry at all.  And keep in mind whatever best practices  I am telling you.  Because whatever I am telling you  is coming from my experience.  It is coming from my time experience.  And it will definitely help you.  Like I said, you can use the live server.  Nothing wrong in that.  Use the live preview from Microsoft.  Write sigma batch op in the comment.  If you are enjoying the course,  write sigma batch op in the comment.  It will be fun to see.  It is free course.  So write sigma course op.  Many people have commented in the last video  that how to do this mouse wheel.  So you have to go to the settings.  You have to write mouse wheel.  And here you have to check  editor mouse wheel zoom.  Then you have to press control.  I have pressed control here.  I will be able to zoom in.  And if I right click on command palette  then I can toggle screencast mode.  So whatever I am writing here  you will get to see.  I have not toggled screencast mode in this video.  Because you already know what type I am typing.  So I can toggle screencast mode  or I can turn it on.  So that I can give you all the things I am doing.  In the last video we talked  about how websites work.  And what we did  you understood very well.  I will take an example of iPhone 15 Pro Max.  And I will show you by ordering  how the client-server interaction will be  whenever a user  orders an iPhone.  So you will find it interesting.  I will show you here.  So guys how the website works here.  I have matched it on Apple.com.  Now that Apple.com is a website.  Data from their servers  will come here.  All the HTML files.  I will quickly click on pre-order.  And after that I will simply  when I am recording  it is not even there by the way.  Because it will come by September.  I will select 15 Pro Max.  Let's take any color.  Let's take Black Titanium.  Let's take 250GB.  Let's take no trading.  Let's take no Apple coverage.  After this you can see  what they have done here.  Their server communication is going on.  After that  this is our original website.  On which we were working.  I will quickly check out here.  I will continue as a guest.  Let me show you something interesting.  I will click on inspect and network.  Look at the two and four communication  is going on with Apple's servers.  Which means that here  as I am doing actions here  the JavaScript is communicating  the server and there  the appropriate action server is taking.  And I am sending the data.  I will name it.  It will deliver on 19th October.  I will tell you the update when it comes.  Everything is fine.  Terms and conditions.  Places your order.  Places your order.  Like the video because I will  order iPhones to explain the web development.  Here we have OTP.  I will confirm it.  OTP and my purchase is done here.  The goal is that  I have requested  something from the server.  I said give me an iPhone 15  Pro Max.  So the communication  is between the server and the client.  This is through JavaScript.  Load the page.  Like you saw I selected iPhone here.  After that I clicked on different things.  So all those things are  the side of the JavaScript.  The styling is the side of the CSS.  And what is written here  is HTML.  You will remember the example.  And if you get a call, I will show it to you.  A lot of people will say that it is free.  I will show this phone when it comes.  I will do it in front of you.  This is how your websites work.  It communicates with the client server.  I hope you understood from this example.  Tell me in the comment section  if I want to give away this iPhone.  What will be the best thing?  You will also know that I have  made a genuine giveaway.  You tell me in the comment section.  Now I want to tell you  where you will get the notes and cheats.  If you go to codevidary.com  you will get the notes.  And you can download the notes here.  With that  you will get to see the cheats.  For example, if I want to access  the HTML cheats,  I can access the cheats here.  All the elements are here.  But in this course, I will tell you  about all the elements.  With that if you want to download  PDF notes from here.  You can download PDF notes.  I have written it in handwritten.  It will be fun to read.  I will tell you everything in this course.  But if you download the notes,  you will have more fun.  I will make your learning experience  so that you will also say that it was fun.  Now I want you all to do  an initial review of this course  in this first video.  I want all of you to go to this video.  Go to this video and post  the first video in the comment section.  Let me know  how you liked this course.  And give me 5 stars.  I will tell you about the initial review.  I know that the course is not over yet.  But what quality and all these things  are commenting on you in the first video.  If you do this, I will like it.  Go to the first video and  rate this course. Now we will talk  about how you can earn money  after doing this course.  The first way to earn money from web development  is very simple. You do freelance.  Freelance as a web developer. You make websites.  There are many websites  that you can make.  And you will get a lot of money by making them.  Many people integrate APIs.  And by integrating APIs,  many people earn a lot of money.  Many people say that chat GBT is here.  Then nothing will happen.  But it is not true.  Making a website for chat GBT  is easier than me.  And when you use chat GBT  you become a chat developer.  So use chat GBT  more and more.  And you can save your time.  In fact, let me tell you the truth.  Ever since the chat GBT came, I have been able to deliver  my freelancing clients.  I had to make all the websites from the beginning.  I do more than half of the work with chat GBT.  And the work that can't be done with chat GBT  I do. Finally, I package it.  And I don't have to answer anyone  what I used with chat GBT  You can deliver everything very easily.  Use chat GBT.  You can't do anything with chat GBT.  You have to use chat GBT.  And after that, you have to make websites  and deliver freelance clients.  From where will you meet freelancing clients?  You can go to a website like Fiverr.  Yes, I know it is difficult to get work on Fiverr.  But you can go to the buyer request.  There is a buyer request option in Fiverr.  You can do research.  If you go here, you can match with buyer.  If I show you images,  You can give your pitch to the buyer request.  You can give your pitch to the buyer request.  You can start your work  to do this work.  You will get a good review on your gig.  You will earn more money.  Suppose there is a gig of Fiverr.  No one has ordered on it.  Then you will never get easy work.  But if you agree on one gig of Fiverr.  5-6 people have ordered.  And everyone has given you 5 stars.  Then things get easier for you.  Because the buyers want  their credibility to be good.  So that they also need work.  And they also want  their money to be wasted.  You can try Fiverr  Upwork and other freelancing websites.  But before trying,  you should come up with good websites.  And in today's date,  you can use responsive cutting edge technologies.  You can integrate 4GPT API.  You will get this kind of work.  No one will tell you to make me a design.  Make it simple.  Most of the clients don't do this.  They do 4GPT today.  You can make complex websites  and earn more money.  Another thing is get a job as a web developer.  If you get a job as a web developer.  If you become a good web developer,  you will get a job.  And in fact,  senior developers' demand is increasing.  And their back edge is also increasing.  People are making more money in coding.  If you are a basic developer,  then you will get 4GPT.  After this, you can sell your services.  By making an Instagram account.  If you upload any kind of images  in an Instagram account.  And if you take a little bit of traction,  where you talk about websites,  about all these things,  then you start approaching clients.  Many clients approach me.  I am not saying that you should have a lot of followers.  You can start with very less followers.  After this, you can give people 1 to 1 help.  You will also get this client on Instagram  or on social media.  You can say at the end of your reel  that if you want to learn anything,  then you come to my DM.  I will tell you or I will tell you.  And you get a client very easily.  Trust me if you get any help.  After this, you can sell the course.  I think this course was not going to sell.  I have just uploaded it for free.  But this course was going to get paid.  The truth is this.  And whenever you get this course paid,  definitely everyone would give money for this course.  It is not necessary that you have to make a web development course.  There are a lot of things inside.  For example, how to use 4GBT API  make it a course.  If you want to make a website,  then it will be easy to sell the course.  The course economy is very huge.  Many people have contacted me  to buy this course.  I am launching this course as a paid course.  But I did not do it.  I wanted to give it free.  I had decided.  People have contacted me till the last moment.  Please don't put it for free.  You will have to write it in the comment section.  And you will have to like it too.  With this course being uploaded for free,  many of the course sellers have been damaged.  Because when iPhone 15, 16, 19  Pro Max is being sold for free, then who will ask BlackBerry?  That too for paid BlackBerry.  And I am saying this because I have put in so much effort  and put in so much experience.  I know that in the coming videos  you will also know.  So stay tuned.  You will get a lot of things in the coming videos.  I am aware of the fact that  people are taking a very slow start.  But remember me.  So access the playlist.  Like the video.  Thank you so much for watching this video.  And I will see you next time.  Thank you."
+}

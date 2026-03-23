@@ -1,0 +1,5 @@
+So you're wondering about CSS selectors in relation to the Sigma Web Development Course. The topic of CSS selectors is covered in Video 17 of the course.
+
+In this video, specifically from timestamp 234 seconds onwards, the instructor explains and demonstrates how to use class selectors, which is one aspect of CSS selectors.
+
+If you'd like to learn more about child selectors or other types of CSS selectors, I recommend checking out that particular video. The instructor should be covering those topics in detail around that time range. Would you like me to guide you on how to access the relevant part of the video?
